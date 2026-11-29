@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-28T03:43:33.576438+00:00",
+  "checked_at": "2026-11-29T02:54:38.281370+00:00",
   "sites": {
     "Saramin": {
       "status": "ok",
-      "collected": 455,
+      "collected": 451,
       "attempts": 28,
       "failures": 0,
       "reason": ""
@@ -24,17 +24,17 @@
     },
     "Incruit": {
       "status": "ok",
-      "collected": 650,
+      "collected": 656,
       "attempts": 28,
       "failures": 0,
       "reason": ""
     },
     "Wanted": {
-      "status": "failed",
-      "collected": 0,
-      "attempts": 3,
-      "failures": 3,
-      "reason": "HTTP 403"
+      "status": "ok",
+      "collected": 133,
+      "attempts": 28,
+      "failures": 0,
+      "reason": ""
     }
   }
 }
