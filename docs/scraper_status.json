@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-01T10:22:15.845001+00:00",
+  "checked_at": "2026-12-02T17:12:06.188403+00:00",
   "sites": {
     "Saramin": {
       "status": "ok",
-      "collected": 455,
+      "collected": 458,
       "attempts": 28,
       "failures": 0,
       "reason": ""
     },
     "JobKorea": {
       "status": "ok",
-      "collected": 223,
+      "collected": 228,
       "attempts": 28,
       "failures": 0,
       "reason": ""
@@ -24,7 +24,7 @@
     },
     "Incruit": {
       "status": "ok",
-      "collected": 653,
+      "collected": 671,
       "attempts": 28,
       "failures": 0,
       "reason": ""
