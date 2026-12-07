@@ -1,5 +1,65 @@
 [
   {
+    "id": "saramin_55719956",
+    "site": "Saramin",
+    "title": "OIL/LNG 터미널 생산운영팀 공무 채용",
+    "company": "코리아에너지터미널(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55719956&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1a58c7e7-c6ae-4b2f-8b62-802c6ed17c49",
+    "deadline": "12/08 마감",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.474473",
+    "is_new": true
+  },
+  {
+    "id": "saramin_55731482",
+    "site": "Saramin",
+    "title": "부산지방세무사회 직원 모집",
+    "company": "부산지방세무사회",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55731482&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=49e0d2e4-4681-44e1-b6eb-92b4089feccc",
+    "deadline": "~ 12/08(화)",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-02T17:14:00.470570",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55705179",
+    "site": "Saramin",
+    "title": "[가톨릭대학교 산학협력단] 직원 채용(연구과제관리)",
+    "company": "가톨릭대학교산학협력단",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705179&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=a0d6f630-adba-43f3-abf4-b7ab44b44af2",
+    "deadline": "~ 12/08(화)",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-01T10:23:26.814900",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55681041",
+    "site": "Saramin",
+    "title": "단국대학교 신규직원 채용공고",
+    "company": "(학)단국대학교",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55681041&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=00fb1c4f-e56b-4c33-afee-2fcbf260a0e6",
+    "deadline": "~ 12/08(화)",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-12-01T10:23:26.812339",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55478608",
+    "site": "Saramin",
+    "title": "2026년 도미노피자 직영매장직 공개채용",
+    "company": "청오디피케이(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55478608&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=4a2295e4-70ca-403e-a0e5-6724cb4eb225",
+    "deadline": "~ 12/08(화)",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-11-09T01:25:07.555559",
+    "is_new": false
+  },
+  {
     "id": "saramin_55691234",
     "site": "Saramin",
     "title": "대전열병합발전(주) 발전설비 운전원(교대근무) 신입사원 채용",
@@ -24,256 +84,1120 @@
     "is_new": false
   },
   {
-    "id": "saramin_55710284",
-    "site": "Saramin",
-    "title": "아진산업(주) 안전보건팀 (채용연계형인턴)",
-    "company": "아진산업(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55710284&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=a0d6f630-adba-43f3-abf4-b7ab44b44af2",
-    "deadline": "~ 12/06(일)",
+    "id": "incruit_2612070000470",
+    "site": "Incruit",
+    "title": "[연세꿈꾸는치과 분당점] 데스크 채용공고 (육아휴직 대체인력)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000470&src=gsw*etc",
+    "deadline": "",
     "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-12-01T10:23:26.816469",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.677516",
+    "is_new": true
   },
   {
-    "id": "saramin_55679737",
-    "site": "Saramin",
-    "title": "삼양케이씨아이 2027년 상반기 신입 채용",
-    "company": "주식회사 삼양케이씨아이",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55679737&location=ts&searchword=%EA%B2%B0%EC%82%B0&searchType=search&paid_fl=n&search_uuid=59c2e8f6-f76c-499e-af82-c4275c1e870b",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "결산",
-    "category": "Accounting",
-    "scraped_at": "2026-11-30T03:07:25.944815",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55642061",
-    "site": "Saramin",
-    "title": "전국지점 차량평가사 신입 수시 채용",
-    "company": "케이지모빌리티플랫폼(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55642061&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=88419ddc-4e7f-4bbf-883b-902f6976df99",
-    "deadline": "~ 12/06(일)",
+    "id": "incruit_2612070000473",
+    "site": "Incruit",
+    "title": "온라인 기반으로 진행되는 코칭플래너 및 교육담당 팀장 모집중(재택가능, 출근자유)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000473&src=gsw*etc",
+    "deadline": "",
     "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-11-29T02:56:27.798428",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.677511",
+    "is_new": true
   },
   {
-    "id": "saramin_55682255",
-    "site": "Saramin",
-    "title": "[롯데아사히주류] 총무 사무직 신입 채용",
-    "company": "(주)롯데아사히주류",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682255&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=ee73e67e-4fad-49ab-85ab-1d75b1ff5e45",
-    "deadline": "~ 12/06(일)",
+    "id": "incruit_2612070000476",
+    "site": "Incruit",
+    "title": "카인드짐 24 시휘트니스 매교점 트레이너 연습생 구인",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000476&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677503",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000479",
+    "site": "Incruit",
+    "title": "카인드짐 24시 휘트니스 매교점 오후트레이너 구인",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000479&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677497",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000480",
+    "site": "Incruit",
+    "title": "[산업용 컴퓨터 하드웨어]기술영업(산업용컴퓨터/서버/네트워크)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000480&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677492",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000482",
+    "site": "Incruit",
+    "title": "[정규직/대기업]  본사직접고용/정작(아주)지원금/전자부품 신입사원채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000482&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677486",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000472",
+    "site": "Incruit",
+    "title": "서울대학교 간호대학 행정실 자체직원(대체인력) 채용 공고",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000472&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677480",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000358",
+    "site": "Incruit",
+    "title": "회사 5t차량 동승자 신호수 계약직 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000358&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677474",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000487",
+    "site": "Incruit",
+    "title": "주5일/연4천] 반도체관련 거래처 영업사원 경력채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000487&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677469",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000488",
+    "site": "Incruit",
+    "title": "블라썸에듀 평촌 영어학원에서 신규관리강사를 모십니다.",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000488&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677463",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000490",
+    "site": "Incruit",
+    "title": "블라썸에듀 산본 영어학원에서 신규관리강사를 모십니다.",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000490&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677458",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000492",
+    "site": "Incruit",
+    "title": "블라썸에듀 안양 영어학원에서 신규관리강사를 모십니다.",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000492&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677452",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000489",
+    "site": "Incruit",
+    "title": "[그룹계열 보일러 제조사] 자재관리 (사원~대리)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000489&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677447",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000504",
+    "site": "Incruit",
+    "title": "화장품 글로벌 영업  (과장~차장급)  /  중견 제약 기업",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000504&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677441",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000500",
+    "site": "Incruit",
+    "title": "의왕시청역 SK뷰 아파트 현장(설비) 안전관리자 구인",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000500&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677434",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000495",
+    "site": "Incruit",
+    "title": "[서울AI재단] 2027년 제1차 신규직원 채용 공고(육아휴직 대체)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000495&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677428",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000503",
+    "site": "Incruit",
+    "title": "[서울 문정] 복강경/내시경 의료기기 Sales 팀장(경력 15년이상) 경력채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000503&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677422",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000510",
+    "site": "Incruit",
+    "title": "LG시스템에어컨 기술영업 구인",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000510&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677413",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000508",
+    "site": "Incruit",
+    "title": "[인계동] 벤처인증기업 고객상담 정규 및 파트 주5일 [함께성장하는 기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000508&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677408",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000507",
+    "site": "Incruit",
+    "title": "기술지원 엔지니어",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000507&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677401",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000505",
+    "site": "Incruit",
+    "title": "주택현장(공사)관리 및 공무 담당 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000505&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677397",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000530",
+    "site": "Incruit",
+    "title": "LG시스템에어컨 기술영업 구인",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000530&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677391",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000531",
+    "site": "Incruit",
+    "title": "[최고수수료적용/회원지원] 수학/과학 선생님 모집.",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000531&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677386",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000515",
+    "site": "Incruit",
+    "title": "38. 경영진 지원(비서) 담당자 [국내 유명 상장기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000515&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677380",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000520",
+    "site": "Incruit",
+    "title": "38. Private Equity 임원급 [글로벌 사모펀드]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000520&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677374",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000518",
+    "site": "Incruit",
+    "title": "38. 로봇용 액추에이터 감속기 설계자 [코스닥 상장 중견 제조기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000518&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677368",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000529",
+    "site": "Incruit",
+    "title": "38. B2C 사업총괄(영업, 마케팅) [프리미엄 생활가전 기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000529&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677362",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000528",
+    "site": "Incruit",
+    "title": "38. Head of Global Business [프리미엄 헬스케어 그룹]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000528&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677356",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000526",
+    "site": "Incruit",
+    "title": "38. 액추에이터 모터 기구 설계,개발 경력직 [코스닥 상장 중견 제조기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000526&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677349",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000525",
+    "site": "Incruit",
+    "title": "38. 영업 본부장 [국내 유명 기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000525&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677343",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000524",
+    "site": "Incruit",
+    "title": "38. CSO(최고 전략 책임자) [PE사 인수 기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000524&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677338",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000523",
+    "site": "Incruit",
+    "title": "38.전장 및 PLC 엔지니어 [PE사 소속 기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000523&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677332",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000522",
+    "site": "Incruit",
+    "title": "38. 기구설계 엔지니어 [PE사 소속 기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000522&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677326",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000521",
+    "site": "Incruit",
+    "title": "38. 디자인 전략 파트 리더 [대기업 지주사]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000521&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677320",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000534",
+    "site": "Incruit",
+    "title": "반도체.디스플레이.광학기술영업 팀원 및 리드(10-20년)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000534&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677314",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000541",
+    "site": "Incruit",
+    "title": "[동대구역] 기업체 출강 영어 강사님을 모집합니다",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000541&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677308",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000545",
+    "site": "Incruit",
+    "title": "[유명기업 관계사] 연구기획팀장 (과제기획/의료기기)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000545&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677303",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000544",
+    "site": "Incruit",
+    "title": "[은평성모] 사회사업팀 사회사업직 (국고지원 계약직) 모집",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000544&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677297",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000506",
+    "site": "Incruit",
+    "title": "영업부 및 생산관리  채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000506&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677291",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000547",
+    "site": "Incruit",
+    "title": "건설사 현장사무실 설비팀  및 개인하수처리시설 시공팀 신입및 경력직 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000547&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677285",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612050000168",
+    "site": "Incruit",
+    "title": "2026년 AP시스템 수시채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000168&src=gsw*etc",
+    "deadline": "",
     "hidden_keyword": "총무",
     "category": "HR",
-    "scraped_at": "2026-11-28T03:44:58.602183",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.677279",
+    "is_new": true
   },
   {
-    "id": "saramin_55693773",
-    "site": "Saramin",
-    "title": "(재)베스티안재단 인사총무실 신입사원(정규직) 채용",
-    "company": "(재)베스티안재단",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55693773&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=43be45e4-75a0-4375-bbd1-50a2c957ce27",
-    "deadline": "~ 12/06(일)",
+    "id": "incruit_2612050000272",
+    "site": "Incruit",
+    "title": "인증 라이선스 기획 담당자 (계약직)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000272&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677274",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000350",
+    "site": "Incruit",
+    "title": "05. General Services & Indirect Procurement Specialist",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000350&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677268",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000356",
+    "site": "Incruit",
+    "title": "GA 보험 총무 경력 채용 공고",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000356&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677262",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612040003172",
+    "site": "Incruit",
+    "title": "37. Total Rewards Professional [유명 럭셔리]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040003172&src=gsw*etc",
+    "deadline": "",
     "hidden_keyword": "인사",
     "category": "HR",
-    "scraped_at": "2026-11-28T03:44:58.599947",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.677256",
+    "is_new": true
   },
   {
-    "id": "saramin_55682416",
-    "site": "Saramin",
-    "title": "식품회사 회계팀 신입사원 채용",
-    "company": "(주)케이에이디에스",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55682416&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=4257e922-7176-4a38-a99a-1b6b0351ee58",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-11-28T03:44:58.594163",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55681040",
-    "site": "Saramin",
-    "title": "[주4일제 기업] 경영지원 계약직 모집 (출산휴가,육아휴직 대체)",
-    "company": "(주)엔에프켐텍",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55681040&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=a489a0b6-9455-4e93-b1bb-2e65dd5e1a45",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "HRD",
+    "id": "incruit_2612050000012",
+    "site": "Incruit",
+    "title": "[울산점] FY27 설 시즈널사원 채용공고 2차(지망선택)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000012&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
     "category": "HR",
-    "scraped_at": "2026-11-27T03:58:35.792654",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.677250",
+    "is_new": true
   },
   {
-    "id": "saramin_55671928",
-    "site": "Saramin",
-    "title": "전략·재무자문부문 Deal3 (M&A) 정규전환형 인턴",
-    "company": "한영회계법인",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55671928&location=ts&searchword=%EC%9E%AC%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=3abd2892-254d-4c38-b8a4-5e1656384231",
-    "deadline": "~ 12/06(일)",
+    "id": "incruit_2612050000152",
+    "site": "Incruit",
+    "title": "[인사노무그룹] 비행장사업소 기간제근로자 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000152&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677244",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612060000001",
+    "site": "Incruit",
+    "title": "[현대로템] Global HR 및 인사제도 운영(평가/승진) 담당자 모집",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612060000001&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677238",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000010",
+    "site": "Incruit",
+    "title": "[천안점]Seasonal사원 채용공고(보건증필수)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000010&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677232",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000013",
+    "site": "Incruit",
+    "title": "성수역 소재  디지털 광고대행사  인사총무 대리/과장급",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000013&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677226",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000092",
+    "site": "Incruit",
+    "title": "2026 JTV 전주방송 채용 공고",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000092&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677220",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000122",
+    "site": "Incruit",
+    "title": "2026년 한국법무보호복지공단 서울북부지부 심리상담직(육아휴직대체직) 경력경쟁 채용시험 공고",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000122&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677215",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000163",
+    "site": "Incruit",
+    "title": "SSAFY 직업상담사&운영자 채용 (계약직)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000163&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677208",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000164",
+    "site": "Incruit",
+    "title": "(주)코스메디슨 인사팀 계약직 채용(육아휴직 대체)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000164&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677202",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000263",
+    "site": "Incruit",
+    "title": "전문 헤드헌터 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000263&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677196",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000351",
+    "site": "Incruit",
+    "title": "05. Staffing Manager [유명컨설팅펌]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000351&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677192",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000360",
+    "site": "Incruit",
+    "title": "2026년 제6회 기간제근로자(세종시탄소중립지원센터) 직원 채용 공고",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000360&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677186",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000419",
+    "site": "Incruit",
+    "title": "[1군종합건설중견기업 S] 인사관리 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000419&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677179",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000509",
+    "site": "Incruit",
+    "title": "HR헤드헌터초빙-각분야경력자가능(영업,인사경력자우대)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000509&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677174",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000512",
+    "site": "Incruit",
+    "title": "38. HRBP [글로벌 하이엔드 브랜드]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000512&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.677168",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612040003086",
+    "site": "Incruit",
+    "title": "39. 글로벌 럭셔리 패션그룹 Business Finance Manager",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040003086&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677162",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000513",
+    "site": "Incruit",
+    "title": "38. HR (payroll, 대리급) [글로벌 탑티어 패션 럭셔리 브랜드]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000513&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677155",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612050000021",
+    "site": "Incruit",
+    "title": "자동차손해배상진흥원 비상임이사 및 감사 후보자 공개모집 공고",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000021&src=gsw*etc",
+    "deadline": "",
     "hidden_keyword": "재무",
     "category": "Accounting",
-    "scraped_at": "2026-11-26T03:56:44.375105",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.677149",
+    "is_new": true
   },
   {
-    "id": "saramin_55654676",
+    "id": "incruit_2612050000169",
+    "site": "Incruit",
+    "title": "2026년 AP시스템 IR홍보팀 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000169&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677143",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612050000245",
+    "site": "Incruit",
+    "title": "[핀다뱅크(현 대원저축은행)] 내부감사 매니저",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000245&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677137",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612050000263",
+    "site": "Incruit",
+    "title": "Forecasting Professional",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000263&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677131",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612050000282",
+    "site": "Incruit",
+    "title": "Data Centre Business Operations Support Specialist (Busan)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612050000282&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677126",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612060000099",
+    "site": "Incruit",
+    "title": "[재생 에너지 전문 투자기업] 인사 및 경영관리 Manager (차장급)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612060000099&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677116",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612060000100",
+    "site": "Incruit",
+    "title": "[투자사] 경영관리 Manager (ESG / Governance / Compliance) 차장급",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612060000100&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677110",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612060000119",
+    "site": "Incruit",
+    "title": "차세대 금융리더  삼성생명 SFP 모집",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612060000119&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677103",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000003",
+    "site": "Incruit",
+    "title": "회계 - 장애인",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000003&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677097",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000012",
+    "site": "Incruit",
+    "title": "글로벌 스포츠브랜드  공식수입원 유통기업 재무회계 과/차장급",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000012&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677093",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000182",
+    "site": "Incruit",
+    "title": "Tax Specialist-글로벌 럭셔리 그룹사",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000182&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677086",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000173",
+    "site": "Incruit",
+    "title": "48. 재무관리 리더 [유명 엔터사]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000173&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677080",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000177",
+    "site": "Incruit",
+    "title": "48. CFO 채용 [국내 유명 상장사]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000177&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677074",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000246",
+    "site": "Incruit",
+    "title": "50. 재무·정산 리더 [글로벌 엔터테인먼트 기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000246&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677069",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000346",
+    "site": "Incruit",
+    "title": "05. Accounting(Sr. Specialist) [유명외국계]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000346&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677062",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000382",
+    "site": "Incruit",
+    "title": "회계 결산 및 재무보고-복합 엔터테인먼트 외국계 기업",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000382&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677055",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000410",
+    "site": "Incruit",
+    "title": "아산 토목현장 사무직 경리 구합니다",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000410&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677049",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000486",
+    "site": "Incruit",
+    "title": "감사팀장  /  중견 제약 기업",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000486&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677043",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000491",
+    "site": "Incruit",
+    "title": "재무 관련  (대리,과장급)  /  중견 제약 기업",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000491&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677037",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000496",
+    "site": "Incruit",
+    "title": "재무조정팀장  /  중견 제약 기업",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000496&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677031",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000527",
+    "site": "Incruit",
+    "title": "38.CFO (최고재무책임자) [국내 유명 상장기업]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000527&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677025",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000514",
+    "site": "Incruit",
+    "title": "38. Private Equity Analyst ~ Associate [국내 유명 PE사]",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000514&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677018",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000536",
+    "site": "Incruit",
+    "title": "[ 재무기획 ] 코스닥 중견 바이오 기업(대전 유성)",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000536&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.677008",
+    "is_new": true
+  },
+  {
+    "id": "incruit_2612070000542",
+    "site": "Incruit",
+    "title": "[관악정다운의료복지사회적협동조합] 총무회계 담당자 (육아휴직대체) 채용",
+    "company": "확인필요",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612070000542&src=gsw*etc",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-07T03:05:09.676989",
+    "is_new": true
+  },
+  {
+    "id": "jk_50494031",
+    "site": "JobKorea",
+    "title": "경농 및 계열사 2027년 상반기 신입사원 모집",
+    "company": "(주)경농",
+    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50494031?Oem_Code=C1&logpath=1&stext=%EC%9D%B8%EC%82%AC&listno=12&sc=630&traceId=4802b393803a0c48160da5de033db34b",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.576092",
+    "is_new": true
+  },
+  {
+    "id": "saramin_55756544",
     "site": "Saramin",
-    "title": "[현대자동차그룹] 테크젠 수시채용",
-    "company": "테크젠(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55654676&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=cad0a2e8-ef5b-4cd1-8540-856a0bf6eba7",
-    "deadline": "~ 12/06(일)",
+    "title": "2027년 기술종합직 신입직원 채용",
+    "company": "(주)진에어",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55756544&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=1a58c7e7-c6ae-4b2f-8b62-802c6ed17c49",
+    "deadline": "~ 12/09(수)",
     "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-11-25T04:48:36.625171",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.473929",
+    "is_new": true
   },
   {
-    "id": "saramin_55654226",
+    "id": "saramin_55733844",
     "site": "Saramin",
-    "title": "[인턴] SA본부 연결결산 컨설팅 인턴 채용",
-    "company": "삼정케이피엠지(유)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55654226&location=ts&searchword=%EA%B2%B0%EC%82%B0&searchType=search&paid_fl=n&search_uuid=d792dc6c-357f-4bb2-b48e-21cdd34e5c31",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "결산",
-    "category": "Accounting",
-    "scraped_at": "2026-11-25T04:48:36.620974",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55653747",
-    "site": "Saramin",
-    "title": "[BGF로지스] 26년 12월 경영지원본부 수시채용(재무·경영관리)",
-    "company": "(주)비지에프로지스",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55653747&location=ts&searchword=%EC%9E%AC%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=2e711491-51b1-42a5-902d-3653ab6ab911",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "재무",
-    "category": "Accounting",
-    "scraped_at": "2026-11-24T05:48:00.696065",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55506815",
-    "site": "Saramin",
-    "title": "관리팀 신입 직원 채용",
-    "company": "한진철관(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55506815&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=e7d85cf2-67c6-41a6-a47e-dd3c74d6e45d",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "HRD",
+    "title": "[외국계/부산 강서구] Office Operations (총무 인턴포지션)",
+    "company": "퍼솔코리아(유)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55733844&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=cc7bb4d8-58ed-478c-8270-146dcb368362",
+    "deadline": "상시채용",
+    "hidden_keyword": "총무",
     "category": "HR",
-    "scraped_at": "2026-11-12T02:43:34.849692",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.473366",
+    "is_new": true
   },
   {
-    "id": "saramin_55503508",
+    "id": "saramin_55551397",
     "site": "Saramin",
-    "title": "(주)세지솔로텍 관리부(회계/총무) 신입 채용공고",
-    "company": "(주)세지솔로텍",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55503508&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=4e2b7ca3-ba3f-416f-8d74-7d8002825b6e",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-11-12T02:43:34.846900",
-    "is_new": false
+    "title": "[체험형 인턴] HR Operations Intern (인사/총무, 6개월)",
+    "company": "(주)고위드",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55551397&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=2882ccc3-1a58-46c5-83c1-5799e28fc518",
+    "deadline": "~ 12/15(화)",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-07T03:05:09.471821",
+    "is_new": true
   },
   {
-    "id": "saramin_55504763",
-    "site": "Saramin",
-    "title": "동은단조(주) 총무/재무회계/생산관리/품질관리 신입 채용 공고",
-    "company": "동은단조(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55504763&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=e032d3a0-758f-4d81-af22-5cf42a6eb79a",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-11-09T01:25:07.552380",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55504613",
+    "id": "saramin_55710256",
     "site": "Saramin",
     "title": "[리드넘버 회계법인] 세무기장 직원 채용(연봉 3,800)",
     "company": "리드넘버회계법인",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55504613&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=9d2f5ccc-0811-41c8-9227-b47a4ad13fff",
-    "deadline": "~ 12/06(일)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55710256&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=e5d3b788-405a-4340-94a5-5581abd0334a",
+    "deadline": "~ 12/30(수)",
     "hidden_keyword": "세무",
     "category": "Accounting",
-    "scraped_at": "2026-11-08T01:04:56.545186",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.469986",
+    "is_new": true
   },
   {
-    "id": "saramin_55503790",
+    "id": "saramin_55710284",
     "site": "Saramin",
-    "title": "세무사무실에서 함께 일할 신입사원을 모집합니다",
-    "company": "탑코리아세무법인",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55503790&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=1ba862df-ab5b-47ef-9077-2aff3ad8036f",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "세무",
+    "title": "아진산업(주) 안전보건팀 보건관리자 채용 (채용연계형인턴)",
+    "company": "아진산업(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55710284&location=ts&searchword=%EC%9E%AC%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=3ada4f45-d9fa-4b33-85cc-82274ac2cebe",
+    "deadline": "~ 12/13(일)",
+    "hidden_keyword": "재무",
     "category": "Accounting",
-    "scraped_at": "2026-11-07T01:33:12.374307",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.468925",
+    "is_new": true
   },
   {
-    "id": "saramin_55502254",
+    "id": "saramin_55647404",
     "site": "Saramin",
-    "title": "(주)에이엠지 회계·세무 담당자 채용 공고",
-    "company": "(주)에이엠지",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55502254&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=1ba862df-ab5b-47ef-9077-2aff3ad8036f",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "세무",
-    "category": "Accounting",
-    "scraped_at": "2026-11-07T01:33:12.373895",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55504791",
-    "site": "Saramin",
-    "title": "사후면세점 재무회계팀 신입 정규직 모집",
-    "company": "청하고려인삼(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55504791&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=f6eb9440-1260-4be8-8999-e4fb09585c5b",
-    "deadline": "~ 12/06(일)",
+    "title": "백오피스·펀드회계·경영지원 신입 (전환형 인턴) - 투자일임사",
+    "company": "주식회사 마디타우파트너스",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55647404&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=6d67224a-bae4-44e5-8723-ce4b39ac2312",
+    "deadline": "~ 12/23(수)",
     "hidden_keyword": "회계",
     "category": "Accounting",
-    "scraped_at": "2026-11-07T01:33:12.372604",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55504692",
-    "site": "Saramin",
-    "title": "(주)삼조건설 경리회계 담당자 채용 [청주 근무]",
-    "company": "(주)삼조건설",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55504692&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=f6eb9440-1260-4be8-8999-e4fb09585c5b",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-11-07T01:33:12.371576",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55459346",
-    "site": "Saramin",
-    "title": "인천대학교 산학협력단(혁신인력개발센터) 직원 채용 공고",
-    "company": "국립대학법인인천대학교",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55459346&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=99b79b5b-f9aa-4bc4-b8c9-3e434588e019",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "HRD",
-    "category": "HR",
-    "scraped_at": "2026-11-03T03:15:43.863458",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55220802",
-    "site": "Saramin",
-    "title": "[(주)블리스팩] 경영지원본부 재무·회계 신입 채용",
-    "company": "(주)블리스팩",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55220802&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=996db90b-f553-4772-bff9-2e66aa101c10",
-    "deadline": "~ 12/06(일)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-10-08T01:40:08.440385",
-    "is_new": false
+    "scraped_at": "2026-12-07T03:05:09.468049",
+    "is_new": true
   },
   {
     "id": "incruit_2612050000274",
@@ -285,7 +1209,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940083",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000275",
@@ -297,7 +1221,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940077",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000276",
@@ -309,7 +1233,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940070",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000277",
@@ -321,7 +1245,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940063",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000279",
@@ -333,7 +1257,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940057",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000286",
@@ -345,7 +1269,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940050",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000002",
@@ -357,7 +1281,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940044",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000004",
@@ -369,7 +1293,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940037",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000006",
@@ -381,7 +1305,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940031",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000005",
@@ -393,7 +1317,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940025",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000008",
@@ -405,7 +1329,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940018",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000009",
@@ -417,7 +1341,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940009",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000010",
@@ -429,7 +1353,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.940000",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000013",
@@ -441,7 +1365,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939993",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000014",
@@ -453,7 +1377,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939985",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000015",
@@ -465,7 +1389,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939977",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000016",
@@ -477,7 +1401,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939969",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000020",
@@ -489,7 +1413,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939960",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000023",
@@ -501,7 +1425,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939953",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000026",
@@ -513,7 +1437,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939945",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000027",
@@ -525,7 +1449,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939937",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000048",
@@ -537,7 +1461,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939929",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000050",
@@ -549,7 +1473,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939921",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000051",
@@ -561,7 +1485,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939914",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000053",
@@ -573,7 +1497,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939908",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000057",
@@ -585,7 +1509,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939900",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000061",
@@ -597,7 +1521,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939893",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000060",
@@ -609,7 +1533,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939886",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000062",
@@ -621,7 +1545,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939879",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000065",
@@ -633,7 +1557,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939872",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000066",
@@ -645,7 +1569,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939865",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000067",
@@ -657,7 +1581,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939857",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000068",
@@ -669,7 +1593,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939850",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000069",
@@ -681,7 +1605,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939843",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000070",
@@ -693,7 +1617,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939835",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000074",
@@ -705,7 +1629,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939829",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000220",
@@ -717,7 +1641,7 @@
     "hidden_keyword": "총무",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939822",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000266",
@@ -729,7 +1653,7 @@
     "hidden_keyword": "총무",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939814",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000194",
@@ -741,7 +1665,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939808",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000210",
@@ -753,7 +1677,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939801",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000218",
@@ -765,7 +1689,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939794",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000261",
@@ -777,7 +1701,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939788",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000265",
@@ -789,7 +1713,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939781",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000003",
@@ -801,7 +1725,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939772",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000018",
@@ -813,7 +1737,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939763",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000059",
@@ -825,7 +1749,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939754",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000072",
@@ -837,7 +1761,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939747",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000028",
@@ -849,7 +1773,7 @@
     "hidden_keyword": "결산",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939739",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612040001836",
@@ -861,7 +1785,7 @@
     "hidden_keyword": "재무",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939731",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612040003106",
@@ -873,7 +1797,7 @@
     "hidden_keyword": "재무",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939724",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000257",
@@ -885,7 +1809,7 @@
     "hidden_keyword": "재무",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939716",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612040002137",
@@ -897,7 +1821,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939709",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000203",
@@ -909,7 +1833,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939703",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000225",
@@ -921,7 +1845,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939696",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000226",
@@ -933,7 +1857,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939688",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000232",
@@ -945,7 +1869,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939680",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000258",
@@ -957,7 +1881,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939673",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000011",
@@ -969,7 +1893,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939662",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000012",
@@ -981,7 +1905,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939654",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000021",
@@ -993,7 +1917,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939645",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612060000024",
@@ -1005,7 +1929,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.939635",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "linkareer_368404",
@@ -1017,7 +1941,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.939614",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "jk_50476311",
@@ -1029,7 +1953,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.821457",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55675738",
@@ -1041,7 +1965,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-06T02:58:50.655283",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55643630",
@@ -1053,7 +1977,7 @@
     "hidden_keyword": "세무",
     "category": "Accounting",
     "scraped_at": "2026-12-06T02:58:50.652986",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612050000050",
@@ -3971,7 +4895,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-04T10:58:15.569777",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -3998,7 +4922,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-04T10:58:15.569763",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -4023,7 +4947,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-04T10:58:15.569736",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -8391,7 +9315,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-02T17:14:00.865366",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -8416,7 +9340,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-02T17:14:00.865348",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -8537,7 +9461,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-02T17:14:00.485077",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -8670,18 +9594,6 @@
     "hidden_keyword": "세무",
     "category": "Accounting",
     "scraped_at": "2026-12-02T17:14:00.471229",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55731482",
-    "site": "Saramin",
-    "title": "부산지방세무사회 직원 모집",
-    "company": "부산지방세무사회",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55731482&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=49e0d2e4-4681-44e1-b6eb-92b4089feccc",
-    "deadline": "~ 12/08(화)",
-    "hidden_keyword": "세무",
-    "category": "Accounting",
-    "scraped_at": "2026-12-02T17:14:00.470570",
     "is_new": false
   },
   {
@@ -11153,7 +12065,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.837951",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -11177,7 +12089,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.830096",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -11201,7 +12113,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.822482",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -11253,18 +12165,6 @@
     "is_new": false
   },
   {
-    "id": "saramin_55705179",
-    "site": "Saramin",
-    "title": "[가톨릭대학교 산학협력단] 직원 채용(연구과제관리)",
-    "company": "가톨릭대학교산학협력단",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705179&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=a0d6f630-adba-43f3-abf4-b7ab44b44af2",
-    "deadline": "~ 12/08(화)",
-    "hidden_keyword": "채용",
-    "category": "HR",
-    "scraped_at": "2026-12-01T10:23:26.814900",
-    "is_new": false
-  },
-  {
     "id": "saramin_55708652",
     "site": "Saramin",
     "title": "2027학년도 상반기 국민대학교 신입 직원(일반직) 채용",
@@ -11310,18 +12210,6 @@
     "hidden_keyword": "HRD",
     "category": "HR",
     "scraped_at": "2026-12-01T10:23:26.813083",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55681041",
-    "site": "Saramin",
-    "title": "단국대학교 신규직원 채용공고",
-    "company": "(학)단국대학교",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55681041&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=00fb1c4f-e56b-4c33-afee-2fcbf260a0e6",
-    "deadline": "~ 12/08(화)",
-    "hidden_keyword": "HRD",
-    "category": "HR",
-    "scraped_at": "2026-12-01T10:23:26.812339",
     "is_new": false
   },
   {
@@ -11441,7 +12329,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.805912",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -24278,7 +25166,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-24T05:48:00.701280",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -28926,7 +29814,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-21T03:01:51.898518",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -33234,7 +34122,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-19T02:59:47.414659",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -33258,7 +34146,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-19T02:59:47.414640",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -33405,7 +34293,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-19T02:59:47.161306",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -35349,7 +36237,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-18T03:24:06.242888",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -37739,7 +38627,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-17T04:22:29.811831",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -47679,7 +48567,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-12T02:43:35.094068",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -51944,7 +52832,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-10T03:59:05.899139",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -53000,7 +53888,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-09T01:25:07.720568",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -53037,18 +53925,6 @@
     "hidden_keyword": "재무",
     "category": "Accounting",
     "scraped_at": "2026-11-09T01:25:07.605776",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55478608",
-    "site": "Saramin",
-    "title": "2026년 도미노피자 직영매장직 공개채용",
-    "company": "청오디피케이(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55478608&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=4a2295e4-70ca-403e-a0e5-6724cb4eb225",
-    "deadline": "~ 12/08(화)",
-    "hidden_keyword": "HRD",
-    "category": "HR",
-    "scraped_at": "2026-11-09T01:25:07.555559",
     "is_new": false
   },
   {
@@ -55400,7 +56276,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-07T01:33:12.650111",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -55424,7 +56300,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-07T01:33:12.650083",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -61663,7 +62539,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-10-31T01:21:47.236801",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -62090,7 +62966,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-10-31T01:21:47.000707",
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00",
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00",
     "is_new": false
   },
   {
@@ -62458,7 +63334,7 @@
     "category": "Data",
     "scraped_at": "2026-10-28T01:03:49.268258",
     "is_new": false,
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00"
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00"
   },
   {
     "id": "saramin_55393440",
@@ -65024,7 +65900,7 @@
     "category": "Data",
     "scraped_at": "2026-10-14T00:59:53.062220",
     "is_new": false,
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00"
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00"
   },
   {
     "id": "jk_50135552",
@@ -65209,7 +66085,7 @@
     "category": "Data",
     "scraped_at": "2026-10-13T02:59:21.697957",
     "is_new": false,
-    "last_seen_at": "2026-12-06T02:57:19.264205+00:00"
+    "last_seen_at": "2026-12-07T03:03:29.590478+00:00"
   },
   {
     "id": "jk_50086162",
