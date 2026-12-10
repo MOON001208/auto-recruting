@@ -1,33 +1,33 @@
 {
-  "checked_at": "2026-12-09T06:20:57.352830+00:00",
+  "checked_at": "2026-12-10T10:08:51.261052+00:00",
   "sites": {
     "Saramin": {
       "status": "ok",
-      "collected": 459,
+      "collected": 462,
       "attempts": 28,
       "failures": 0,
       "reason": ""
     },
     "JobKorea": {
-      "status": "ok",
-      "collected": 205,
-      "attempts": 28,
-      "failures": 0,
-      "reason": ""
+      "status": "failed",
+      "collected": 0,
+      "attempts": 3,
+      "failures": 3,
+      "reason": "ConnectTimeout"
     },
     "Linkareer": {
       "status": "ok",
-      "collected": 20,
+      "collected": 21,
       "attempts": 29,
       "failures": 0,
       "reason": ""
     },
     "Incruit": {
-      "status": "ok",
-      "collected": 654,
+      "status": "degraded",
+      "collected": 641,
       "attempts": 28,
-      "failures": 0,
-      "reason": ""
+      "failures": 1,
+      "reason": "ReadTimeout"
     },
     "Wanted": {
       "status": "failed",
