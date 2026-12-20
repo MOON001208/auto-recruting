@@ -1,5 +1,53 @@
 [
   {
+    "id": "saramin_55814724",
+    "site": "Saramin",
+    "title": "하이록코리아(주) 신입사원 채용 공고",
+    "company": "하이록코리아주식회사",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55814724&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=016b6497-c053-424c-8563-9bd7d8f33dd9",
+    "deadline": "~ 12/21(월)",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-14T09:52:08.754265",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55532340",
+    "site": "Saramin",
+    "title": "[여수산단] 재원산업(주) 재무관리실 회계담당 (대졸 신입)",
+    "company": "재원산업(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55532340&location=ts&searchword=%EC%9E%AC%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=d868bae5-69d3-4f11-803c-2a7ea1a98c3a",
+    "deadline": "~ 12/21(월)",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-11T11:21:17.817777",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55729343",
+    "site": "Saramin",
+    "title": "2026년 신입직원 공개채용",
+    "company": "두원이에프씨(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55729343&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=fbb712f4-9e32-4c3d-be38-73d780f1f0b3",
+    "deadline": "~ 12/21(월)",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-02T17:14:00.483191",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55364969",
+    "site": "Saramin",
+    "title": "세무사사무실 사원 채용합니다.",
+    "company": "위너스세무회계",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55364969&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=ef50863a-0995-404f-9b06-8db3b4b84d02",
+    "deadline": "~ 12/21(월)",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-10-23T00:28:51.612767",
+    "is_new": false
+  },
+  {
     "id": "saramin_55840713",
     "site": "Saramin",
     "title": "총무팀(인사파트) 연말정산 지원업무 계약직일반업무원 모집",
@@ -239,7 +287,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-19T02:59:47.161306",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -255,64 +303,28 @@
     "is_new": false
   },
   {
-    "id": "saramin_55732674",
-    "site": "Saramin",
-    "title": "[하림그룹] 한국썸벧(주) 인사총무 신입사원 채용",
-    "company": "한국썸벧(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55732674&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=23a9a19e-d51e-4e8e-9a75-3e9a931039fd",
-    "deadline": "~ 12/19(토)",
-    "hidden_keyword": "인사",
+    "id": "linkareer_372311",
+    "site": "Linkareer",
+    "title": "키핀터치 콘텐츠 디자인 인턴 채용공고",
+    "company": "(주)필블랭크",
+    "link": "https://linkareer.com/activity/372311",
+    "deadline": "PENDING",
+    "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-12-02T17:14:00.475815",
-    "is_new": false
+    "scraped_at": "2026-12-20T00:22:02.956360",
+    "is_new": true
   },
   {
-    "id": "saramin_55621835",
+    "id": "saramin_55878203",
     "site": "Saramin",
-    "title": "[세담세무법인] 본점 사무실 확장이전으로 인한 신입직원 모집",
-    "company": "세담세무법인",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55621835&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=30eec7f4-c04b-4828-9745-61eb3cb0f030",
-    "deadline": "~ 12/19(토)",
-    "hidden_keyword": "세무",
-    "category": "Accounting",
-    "scraped_at": "2026-11-23T02:15:45.242015",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55620064",
-    "site": "Saramin",
-    "title": "티앤엘세무법인에서 세무회계원을 모시고 있어요",
-    "company": "티앤엘세무법인",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55620064&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=5e7ee65f-e9c2-418b-ad0b-ecd86dcc87f6",
-    "deadline": "~ 12/19(토)",
-    "hidden_keyword": "세무",
-    "category": "Accounting",
-    "scraped_at": "2026-11-20T02:52:42.706415",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55344120",
-    "site": "Saramin",
-    "title": "유니브 재무총무팀 총무 인턴 (전환형)",
-    "company": "(주)유니브",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55344120&location=ts&searchword=%EC%9E%AC%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=f4a95737-4710-4800-829f-b81511909a74",
-    "deadline": "~ 12/19(토)",
-    "hidden_keyword": "재무",
-    "category": "Accounting",
-    "scraped_at": "2026-10-21T00:27:41.786138",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55338996",
-    "site": "Saramin",
-    "title": "[링커리어] 재무담당 채용전환형 인턴",
-    "company": "(주)링커리어",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55338996&location=ts&searchword=%EC%9E%AC%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=f4a95737-4710-4800-829f-b81511909a74",
-    "deadline": "~ 12/19(토)",
-    "hidden_keyword": "재무",
-    "category": "Accounting",
-    "scraped_at": "2026-10-21T00:27:41.785844",
-    "is_new": false
+    "title": "2026년 하반기 평화그룹 신입 수시채용 (12/18 ~ 27)",
+    "company": "평화홀딩스(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55878203&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=eaadf6ce-b283-4b75-a865-06f5e4261357",
+    "deadline": "~ 12/27(일)",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-20T00:22:02.680032",
+    "is_new": true
   },
   {
     "id": "incruit_2612180003469",
@@ -335,8 +347,8 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-19T01:03:43.669671",
-    "last_seen_at": "2026-12-19T01:03:43.669674+00:00",
-    "is_new": true
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "is_new": false
   },
   {
     "id": "linkareer_366344",
@@ -348,7 +360,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-19T01:03:43.669651",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "jk_50558591",
@@ -360,7 +372,7 @@
     "hidden_keyword": "결산",
     "category": "Accounting",
     "scraped_at": "2026-12-19T01:03:43.530181",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "jk_50556739",
@@ -372,7 +384,7 @@
     "hidden_keyword": "결산",
     "category": "Accounting",
     "scraped_at": "2026-12-19T01:03:43.520769",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "jk_50543429",
@@ -384,7 +396,7 @@
     "hidden_keyword": "결산",
     "category": "Accounting",
     "scraped_at": "2026-12-19T01:03:43.514736",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "jk_50556084",
@@ -396,7 +408,7 @@
     "hidden_keyword": "결산",
     "category": "Accounting",
     "scraped_at": "2026-12-19T01:03:43.498181",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55551397",
@@ -408,7 +420,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-19T01:03:43.364701",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55880702",
@@ -420,7 +432,7 @@
     "hidden_keyword": "결산",
     "category": "Accounting",
     "scraped_at": "2026-12-19T01:03:43.363312",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55879924",
@@ -432,7 +444,7 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-19T01:03:43.360317",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55817925",
@@ -457,8 +469,8 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-19T01:03:43.359554",
-    "last_seen_at": "2026-12-19T01:03:43.359556+00:00",
-    "is_new": true
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "is_new": false
   },
   {
     "id": "saramin_55808058",
@@ -486,8 +498,8 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-19T01:03:43.359000",
-    "last_seen_at": "2026-12-19T01:03:43.359015+00:00",
-    "is_new": true
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "is_new": false
   },
   {
     "id": "incruit_2612180000147",
@@ -2262,7 +2274,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-18T01:11:52.420320",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -7207,7 +7219,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-15T15:58:40.624234",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -8984,18 +8996,6 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-14T09:52:08.755204",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55814724",
-    "site": "Saramin",
-    "title": "하이록코리아(주) 신입사원 채용 공고",
-    "company": "하이록코리아주식회사",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55814724&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=016b6497-c053-424c-8563-9bd7d8f33dd9",
-    "deadline": "~ 12/21(월)",
-    "hidden_keyword": "채용",
-    "category": "HR",
-    "scraped_at": "2026-12-14T09:52:08.754265",
     "is_new": false
   },
   {
@@ -12626,18 +12626,6 @@
     "is_new": false
   },
   {
-    "id": "saramin_55532340",
-    "site": "Saramin",
-    "title": "[여수산단] 재원산업(주) 재무관리실 회계담당 (대졸 신입)",
-    "company": "재원산업(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55532340&location=ts&searchword=%EC%9E%AC%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=d868bae5-69d3-4f11-803c-2a7ea1a98c3a",
-    "deadline": "~ 12/21(월)",
-    "hidden_keyword": "재무",
-    "category": "Accounting",
-    "scraped_at": "2026-12-11T11:21:17.817777",
-    "is_new": false
-  },
-  {
     "id": "saramin_55807196",
     "site": "Saramin",
     "title": "[딜로이트 안진회계법인] 경영자문부문 M&A2 단기 인턴",
@@ -15073,7 +15061,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-10T10:12:19.995223",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -28731,19 +28719,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-02T17:14:00.485077",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55729343",
-    "site": "Saramin",
-    "title": "2026년 신입직원 공개채용",
-    "company": "두원이에프씨(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55729343&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=fbb712f4-9e32-4c3d-be38-73d780f1f0b3",
-    "deadline": "~ 12/21(월)",
-    "hidden_keyword": "채용",
-    "category": "HR",
-    "scraped_at": "2026-12-02T17:14:00.483191",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -31251,7 +31227,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.837951",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -31275,7 +31251,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.830096",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -31299,7 +31275,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.822482",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -31431,7 +31407,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.805912",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -53044,7 +53020,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-19T02:59:47.414640",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -55108,7 +55084,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-18T03:24:06.242888",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -71206,7 +71182,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-10T03:59:05.899139",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -74602,7 +74578,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-07T01:33:12.650111",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -74626,7 +74602,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-07T01:33:12.650083",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -81292,7 +81268,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-10-31T01:21:47.000707",
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00",
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
     "is_new": false
   },
   {
@@ -81660,7 +81636,7 @@
     "category": "Data",
     "scraped_at": "2026-10-28T01:03:49.268258",
     "is_new": false,
-    "last_seen_at": "2026-12-19T01:02:04.102432+00:00"
+    "last_seen_at": "2026-12-20T00:20:27.274637+00:00"
   },
   {
     "id": "saramin_55393440",
@@ -82188,18 +82164,6 @@
     "hidden_keyword": "결산",
     "category": "Accounting",
     "scraped_at": "2026-10-23T00:28:51.613371",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55364969",
-    "site": "Saramin",
-    "title": "세무사사무실 사원 채용합니다.",
-    "company": "위너스세무회계",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55364969&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=ef50863a-0995-404f-9b06-8db3b4b84d02",
-    "deadline": "~ 12/21(월)",
-    "hidden_keyword": "세무",
-    "category": "Accounting",
-    "scraped_at": "2026-10-23T00:28:51.612767",
     "is_new": false
   },
   {
