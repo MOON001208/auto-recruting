@@ -1,5 +1,77 @@
 [
   {
+    "id": "saramin_55863657",
+    "site": "Saramin",
+    "title": "HR 인턴십 모집",
+    "company": "(주)에스엠엔터테인먼트",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55863657&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=84dae043-d30f-4f29-ac61-1bb83e293bc0",
+    "deadline": "~ 12/22(화)",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-12-18T01:11:52.418292",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55781230",
+    "site": "Saramin",
+    "title": "2026년 신입사원 채용 (영업지원 AR/기술엔지니어)",
+    "company": "키엔스코리아(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781230&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7fad6406-53c4-4a66-98c2-9f7b7aae6de2",
+    "deadline": "~ 12/22(화)",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-09T06:22:18.883871",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55783945",
+    "site": "Saramin",
+    "title": "인사팀 신입직원 채용",
+    "company": "유안타증권(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783945&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=1841baed-1cd8-4634-91b1-151fe3feb243",
+    "deadline": "~ 12/22(화)",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-08T07:28:04.002383",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55646840",
+    "site": "Saramin",
+    "title": "2026년 삼구아이앤씨 SK하이닉스 용인캠퍼스 경영지원팀 신입 채용",
+    "company": "(주)삼구아이앤씨",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55646840&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=883efd00-c758-4403-8dfc-202af3ade188",
+    "deadline": "~ 12/22(화)",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-11-24T05:48:00.698559",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55378920",
+    "site": "Saramin",
+    "title": "자동차 부품 제조업 사무보조 및 총무 담당 모집",
+    "company": "이씨아이(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55378920&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=5f338335-8306-48bc-b517-c0b1290d3a6a",
+    "deadline": "~ 12/22(화)",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-10-24T00:21:25.137457",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55375300",
+    "site": "Saramin",
+    "title": "[스튜디오비사이드] 회계/총무 담당자 채용",
+    "company": "주식회사 스튜디오비사이드",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55375300&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=72890022-d3de-4284-81f1-e06b36bffb41",
+    "deadline": "~ 12/22(화)",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-10-24T00:21:25.133563",
+    "is_new": false
+  },
+  {
     "id": "saramin_55814724",
     "site": "Saramin",
     "title": "하이록코리아(주) 신입사원 채용 공고",
@@ -48,236 +120,670 @@
     "is_new": false
   },
   {
-    "id": "saramin_55840713",
-    "site": "Saramin",
-    "title": "총무팀(인사파트) 연말정산 지원업무 계약직일반업무원 모집",
-    "company": "고려대부속안산병원",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55840713&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=513ba664-4ec1-4814-b833-1f4c9997fda8",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "인사",
-    "category": "HR",
-    "scraped_at": "2026-12-16T09:46:15.745317",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55797801",
-    "site": "Saramin",
-    "title": "기계 가공 생산직 채용전환형 인턴 모집 (성서공장)",
-    "company": "삼익THK(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797801&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=5796dec3-9952-49c9-9c57-291bce62a989",
-    "deadline": "~ 12/20(일)",
+    "id": "wanted_358336",
+    "site": "Wanted",
+    "title": "클라우드 솔루션 엔지니어",
+    "company": "엘리스",
+    "link": "https://www.wanted.co.kr/wd/358336",
+    "deadline": "",
     "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-12-12T11:42:26.727598",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.359646",
+    "is_new": true
   },
   {
-    "id": "saramin_55814886",
-    "site": "Saramin",
-    "title": "[제조본부] 안산공장 생산관리파트 생산기획 담당자 신입 채용",
-    "company": "(주)아워홈",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55814886&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=e691e24d-16d3-4fcd-9d1f-7a8c53606071",
-    "deadline": "~ 12/20(일)",
+    "id": "wanted_394491",
+    "site": "Wanted",
+    "title": "[株式会社LITALICO]  SaaS 인사이드 세일즈 _근무지 일본",
+    "company": "원티드_일본 현지 채용",
+    "link": "https://www.wanted.co.kr/wd/394491",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.358935",
+    "is_new": true
+  },
+  {
+    "id": "wanted_391369",
+    "site": "Wanted",
+    "title": "[株式会社LITALICO] 전사 보안 담당 (전사 공통 프로젝트 담당) _근무지 일본",
+    "company": "원티드_일본 현지 채용",
+    "link": "https://www.wanted.co.kr/wd/391369",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.357616",
+    "is_new": true
+  },
+  {
+    "id": "wanted_404094",
+    "site": "Wanted",
+    "title": "채용 담당자 (Recruiter)",
+    "company": "커넥트웨이브",
+    "link": "https://www.wanted.co.kr/wd/404094",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.356920",
+    "is_new": true
+  },
+  {
+    "id": "wanted_383796",
+    "site": "Wanted",
+    "title": "AI 채용솔루션 풀스택 개발자(3년이상)",
+    "company": "인딥에이아이",
+    "link": "https://www.wanted.co.kr/wd/383796",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.356450",
+    "is_new": true
+  },
+  {
+    "id": "wanted_324436",
+    "site": "Wanted",
+    "title": "IR·공시 담당자",
+    "company": "엘리스",
+    "link": "https://www.wanted.co.kr/wd/324436",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.355957",
+    "is_new": true
+  },
+  {
+    "id": "wanted_400794",
+    "site": "Wanted",
+    "title": "[AI Robot Association (AIRoA)] R&D-038 Data Engineer_근무지 일본",
+    "company": "원티드_일본 현지 채용",
+    "link": "https://www.wanted.co.kr/wd/400794",
+    "deadline": "",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.355421",
+    "is_new": true
+  },
+  {
+    "id": "wanted_389845",
+    "site": "Wanted",
+    "title": "총무 담당자 (General Affairs)",
+    "company": "홀리데이로보틱스",
+    "link": "https://www.wanted.co.kr/wd/389845",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.354619",
+    "is_new": true
+  },
+  {
+    "id": "wanted_296367",
+    "site": "Wanted",
+    "title": "GA Manager(총무)_10년 이상",
+    "company": "페이타랩(패스오더)",
+    "link": "https://www.wanted.co.kr/wd/296367",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.354072",
+    "is_new": true
+  },
+  {
+    "id": "wanted_399936",
+    "site": "Wanted",
+    "title": "경영지원팀",
+    "company": "와이케이컴퍼니",
+    "link": "https://www.wanted.co.kr/wd/399936",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.353420",
+    "is_new": true
+  },
+  {
+    "id": "wanted_401362",
+    "site": "Wanted",
+    "title": "[HR] GA 매니저",
+    "company": "더스윙",
+    "link": "https://www.wanted.co.kr/wd/401362",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.352968",
+    "is_new": true
+  },
+  {
+    "id": "wanted_393327",
+    "site": "Wanted",
+    "title": "[개발부문] R&D 연구소 운영 담당자",
+    "company": "니어스랩",
+    "link": "https://www.wanted.co.kr/wd/393327",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.352459",
+    "is_new": true
+  },
+  {
+    "id": "wanted_393527",
+    "site": "Wanted",
+    "title": "GA Manager (3년 이상)",
+    "company": "유닛블랙",
+    "link": "https://www.wanted.co.kr/wd/393527",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.351847",
+    "is_new": true
+  },
+  {
+    "id": "wanted_383004",
+    "site": "Wanted",
+    "title": "[아정당] CS센터 사무보조 담당자 (덕천)",
+    "company": "아정네트웍스",
+    "link": "https://www.wanted.co.kr/wd/383004",
+    "deadline": "",
+    "hidden_keyword": "총무",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.351273",
+    "is_new": true
+  },
+  {
+    "id": "wanted_401009",
+    "site": "Wanted",
+    "title": "[피플+] TA(Talent Aquisition) 매니저",
+    "company": "엔비티(NBT)",
+    "link": "https://www.wanted.co.kr/wd/401009",
+    "deadline": "",
     "hidden_keyword": "HRD",
     "category": "HR",
-    "scraped_at": "2026-12-12T11:42:26.725161",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.350212",
+    "is_new": true
   },
   {
-    "id": "saramin_55797198",
-    "site": "Saramin",
-    "title": "[녹십자그룹] GC셀 세포치료제 품질관리 담당자 모집 (신입)",
-    "company": "(주)지씨셀",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797198&location=ts&searchword=HRM&searchType=search&paid_fl=n&search_uuid=aba3b826-3bff-4eaf-97ea-ff848bf7aacd",
-    "deadline": "~ 12/20(일)",
+    "id": "wanted_376361",
+    "site": "Wanted",
+    "title": "HR/GA Team Leader",
+    "company": "하이퍼리즘",
+    "link": "https://www.wanted.co.kr/wd/376361",
+    "deadline": "",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.349740",
+    "is_new": true
+  },
+  {
+    "id": "wanted_378186",
+    "site": "Wanted",
+    "title": "[HYBE] HRD(교육) 및 OD(조직개발)",
+    "company": "하이브(HYBE)",
+    "link": "https://www.wanted.co.kr/wd/378186",
+    "deadline": "",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.349301",
+    "is_new": true
+  },
+  {
+    "id": "wanted_402215",
+    "site": "Wanted",
+    "title": "HRD/OD 담당자 (AX Culture & Learning)",
+    "company": "컬리",
+    "link": "https://www.wanted.co.kr/wd/402215",
+    "deadline": "",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.348657",
+    "is_new": true
+  },
+  {
+    "id": "wanted_404168",
+    "site": "Wanted",
+    "title": "[SK bioscience] HRM",
+    "company": "에스케이그룹 (SK)",
+    "link": "https://www.wanted.co.kr/wd/404168",
+    "deadline": "",
     "hidden_keyword": "HRM",
     "category": "HR",
-    "scraped_at": "2026-12-10T10:12:20.005013",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.348177",
+    "is_new": true
   },
   {
-    "id": "saramin_55787739",
-    "site": "Saramin",
-    "title": "(주)한솥 총무팀 신입 채용",
-    "company": "(주)한솥",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55787739&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=b72cbb5c-e8e2-4349-a7fc-34f595ba8a1e",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "총무",
+    "id": "wanted_403129",
+    "site": "Wanted",
+    "title": "스타트업 주니어 HRBP",
+    "company": "스마일샤크",
+    "link": "https://www.wanted.co.kr/wd/403129",
+    "deadline": "",
+    "hidden_keyword": "인사",
     "category": "HR",
-    "scraped_at": "2026-12-09T06:22:18.882530",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.347712",
+    "is_new": true
   },
   {
-    "id": "saramin_55767194",
-    "site": "Saramin",
-    "title": "[한국콜마] 26년 12월 기술연구원 단기계약직 수시채용",
-    "company": "한국콜마(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767194&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=044d3769-3b9e-4389-8eae-f0be272658da",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "채용",
+    "id": "wanted_394445",
+    "site": "Wanted",
+    "title": "Talent Acquisition Manager",
+    "company": "버핏서울",
+    "link": "https://www.wanted.co.kr/wd/394445",
+    "deadline": "",
+    "hidden_keyword": "인사",
     "category": "HR",
-    "scraped_at": "2026-12-08T07:28:04.006875",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.347278",
+    "is_new": true
   },
   {
-    "id": "saramin_55767253",
-    "site": "Saramin",
-    "title": "[한국콜마] 26년 12월 부천사업장 시설 분야 신입사원 수시채용",
-    "company": "한국콜마(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767253&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=044d3769-3b9e-4389-8eae-f0be272658da",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "채용",
+    "id": "wanted_400833",
+    "site": "Wanted",
+    "title": "HRBP - Corporate",
+    "company": "샤넬(Chanel)",
+    "link": "https://www.wanted.co.kr/wd/400833",
+    "deadline": "",
+    "hidden_keyword": "인사",
     "category": "HR",
-    "scraped_at": "2026-12-08T07:28:04.006238",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.346648",
+    "is_new": true
   },
   {
-    "id": "saramin_55767024",
-    "site": "Saramin",
-    "title": "대우제약(주) 생산부 무균제제팀 직원 채용 공고",
-    "company": "대우제약(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767024&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=044d3769-3b9e-4389-8eae-f0be272658da",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "채용",
+    "id": "wanted_403923",
+    "site": "Wanted",
+    "title": "HR Lead",
+    "company": "티맵모빌리티",
+    "link": "https://www.wanted.co.kr/wd/403923",
+    "deadline": "",
+    "hidden_keyword": "인사",
     "category": "HR",
-    "scraped_at": "2026-12-08T07:28:04.005514",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.346182",
+    "is_new": true
   },
   {
-    "id": "saramin_55754591",
-    "site": "Saramin",
-    "title": "쎄트렉아이 2026 신입 채용, SI Future-Ship 모집",
-    "company": "(주)쎄트렉아이",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754591&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=2da984f9-7171-47ef-bac4-89b2ff3be6a8",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "채용",
+    "id": "wanted_401519",
+    "site": "Wanted",
+    "title": "Business Operations Manager (경영운영 매니저)",
+    "company": "누비랩",
+    "link": "https://www.wanted.co.kr/wd/401519",
+    "deadline": "",
+    "hidden_keyword": "인사",
     "category": "HR",
-    "scraped_at": "2026-12-05T03:20:01.493603",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.345696",
+    "is_new": true
   },
   {
-    "id": "saramin_55743066",
-    "site": "Saramin",
-    "title": "제조업회계업무담당자모집",
-    "company": "영남금속",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55743066&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=d11d2eb4-6033-4f88-b3a2-f381dcaf2b5c",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "회계",
+    "id": "wanted_341318",
+    "site": "Wanted",
+    "title": "HR 매니저 (5년 이상)",
+    "company": "테이텀",
+    "link": "https://www.wanted.co.kr/wd/341318",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.345020",
+    "is_new": true
+  },
+  {
+    "id": "wanted_402643",
+    "site": "Wanted",
+    "title": "[스탠드오일] 인사팀 팀장",
+    "company": "코자",
+    "link": "https://www.wanted.co.kr/wd/402643",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.344525",
+    "is_new": true
+  },
+  {
+    "id": "wanted_403653",
+    "site": "Wanted",
+    "title": "UX센터 퍼블리셔",
+    "company": "휴먼컨설팅그룹",
+    "link": "https://www.wanted.co.kr/wd/403653",
+    "deadline": "",
+    "hidden_keyword": "인사",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.344053",
+    "is_new": true
+  },
+  {
+    "id": "wanted_403771",
+    "site": "Wanted",
+    "title": "파생상품관련 결산 업무 및 내부통제 업무 (Currency management& Risk and Internal Control professional)",
+    "company": "SIEMENS(지멘스)",
+    "link": "https://www.wanted.co.kr/wd/403771",
+    "deadline": "",
+    "hidden_keyword": "결산",
     "category": "Accounting",
-    "scraped_at": "2026-12-03T21:22:05.439850",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.343416",
+    "is_new": true
   },
   {
-    "id": "saramin_55718760",
-    "site": "Saramin",
-    "title": "검사개발팀 인턴 채용",
-    "company": "(주)오알피연구소",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718760&location=ts&searchword=HRM&searchType=search&paid_fl=n&search_uuid=03c07549-cc29-40e1-8987-2e789d44a316",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "HRM",
-    "category": "HR",
-    "scraped_at": "2026-12-02T17:14:00.478597",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55628130",
-    "site": "Saramin",
-    "title": "회계법인 기장팀 신입직원을 모집합니다",
-    "company": "대현회계법인",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55628130&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=d60eb08f-b970-40e7-84f8-3f28013f7e59",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "회계",
+    "id": "wanted_401985",
+    "site": "Wanted",
+    "title": "재무회계/결산/정산 담당자 (4~10년)",
+    "company": "웃는생각컴퍼니",
+    "link": "https://www.wanted.co.kr/wd/401985",
+    "deadline": "",
+    "hidden_keyword": "결산",
     "category": "Accounting",
-    "scraped_at": "2026-11-23T02:15:45.240531",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.342957",
+    "is_new": true
   },
   {
-    "id": "saramin_55628802",
-    "site": "Saramin",
-    "title": "광주현대병원 총무부 사원 채용(신입/정규직)",
-    "company": "광주현대병원",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55628802&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=55854bcb-b04b-4409-9f53-5559c5d3a903",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "총무",
-    "category": "HR",
-    "scraped_at": "2026-11-21T03:01:51.625808",
-    "is_new": false
+    "id": "wanted_401920",
+    "site": "Wanted",
+    "title": "온라인 사업 결산 담당자",
+    "company": "메가스터디교육",
+    "link": "https://www.wanted.co.kr/wd/401920",
+    "deadline": "",
+    "hidden_keyword": "결산",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.342506",
+    "is_new": true
   },
   {
-    "id": "saramin_55630706",
-    "site": "Saramin",
-    "title": "아산공장 총무과 사무직 채용(신입)",
-    "company": "주식회사 동보 아산공장",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55630706&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=55854bcb-b04b-4409-9f53-5559c5d3a903",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "총무",
-    "category": "HR",
-    "scraped_at": "2026-11-21T03:01:51.625115",
-    "is_new": false
+    "id": "wanted_402240",
+    "site": "Wanted",
+    "title": "해외 결산 담당자",
+    "company": "이삼오구",
+    "link": "https://www.wanted.co.kr/wd/402240",
+    "deadline": "",
+    "hidden_keyword": "결산",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.342031",
+    "is_new": true
   },
   {
-    "id": "saramin_55631545",
-    "site": "Saramin",
-    "title": "경영지원실 총무팀 신입 모집",
-    "company": "(주)코어로보틱스",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55631545&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=55854bcb-b04b-4409-9f53-5559c5d3a903",
-    "deadline": "~ 12/20(일)",
-    "hidden_keyword": "총무",
-    "category": "HR",
-    "scraped_at": "2026-11-21T03:01:51.624080",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55628748",
-    "site": "Saramin",
-    "title": "[정규직 채용] 건설기계 등록 및 세무보조 사무 담당자",
-    "company": "(주)선진중기",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55628748&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=ad454d5c-0c50-44ed-bc9a-0f8dea8eed40",
-    "deadline": "~ 12/20(일)",
+    "id": "wanted_404208",
+    "site": "Wanted",
+    "title": "[롯데마트ㆍ롯데슈퍼] 세무담당 (법인세·부가세)",
+    "company": "롯데그룹 (LOTTE)",
+    "link": "https://www.wanted.co.kr/wd/404208",
+    "deadline": "",
     "hidden_keyword": "세무",
     "category": "Accounting",
-    "scraped_at": "2026-11-21T03:01:51.621411",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.341460",
+    "is_new": true
   },
   {
-    "id": "saramin_55630227",
-    "site": "Saramin",
-    "title": "관리팀 신입/인턴 채용 - 무역서류·무역회계·총무",
-    "company": "(주)디에이치앤",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55630227&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=3e88053d-2708-4179-be4d-7ff78e1c98da",
-    "deadline": "~ 12/20(일)",
+    "id": "wanted_400701",
+    "site": "Wanted",
+    "title": "지점 운영지원 담당자",
+    "company": "세무법인 세이브택스",
+    "link": "https://www.wanted.co.kr/wd/400701",
+    "deadline": "",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.340902",
+    "is_new": true
+  },
+  {
+    "id": "wanted_404209",
+    "site": "Wanted",
+    "title": "[롯데마트ㆍ롯데슈퍼] 재고수불· 원가회계 담당",
+    "company": "롯데그룹 (LOTTE)",
+    "link": "https://www.wanted.co.kr/wd/404209",
+    "deadline": "",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.340478",
+    "is_new": true
+  },
+  {
+    "id": "wanted_402168",
+    "site": "Wanted",
+    "title": "세무자문부문 Business Tax 2본부 회계사",
+    "company": "딜로이트(Deloitte)",
+    "link": "https://www.wanted.co.kr/wd/402168",
+    "deadline": "",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.339286",
+    "is_new": true
+  },
+  {
+    "id": "wanted_325767",
+    "site": "Wanted",
+    "title": "재무회계 (3년 이상)",
+    "company": "에이든랩",
+    "link": "https://www.wanted.co.kr/wd/325767",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.338591",
+    "is_new": true
+  },
+  {
+    "id": "wanted_393032",
+    "site": "Wanted",
+    "title": "FP&A 팀장",
+    "company": "쏘카(SOCAR)",
+    "link": "https://www.wanted.co.kr/wd/393032",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.338039",
+    "is_new": true
+  },
+  {
+    "id": "wanted_403431",
+    "site": "Wanted",
+    "title": "경영지원 (3년 이상)",
+    "company": "에이치이공일",
+    "link": "https://www.wanted.co.kr/wd/403431",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.337574",
+    "is_new": true
+  },
+  {
+    "id": "wanted_392306",
+    "site": "Wanted",
+    "title": "재무회계 담당자",
+    "company": "패스트뷰",
+    "link": "https://www.wanted.co.kr/wd/392306",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.336570",
+    "is_new": true
+  },
+  {
+    "id": "wanted_389944",
+    "site": "Wanted",
+    "title": "[재무팀] 회계/자금 담당자 (5년 이상)",
+    "company": "가제트코리아",
+    "link": "https://www.wanted.co.kr/wd/389944",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.335523",
+    "is_new": true
+  },
+  {
+    "id": "wanted_403912",
+    "site": "Wanted",
+    "title": "[경영지원실] IR 투자유치 및 IPO 신입",
+    "company": "아토모스",
+    "link": "https://www.wanted.co.kr/wd/403912",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.335064",
+    "is_new": true
+  },
+  {
+    "id": "wanted_396715",
+    "site": "Wanted",
+    "title": "재무/회계 담당자 (3년 이하)",
+    "company": "짐싸(ZIMSSA)",
+    "link": "https://www.wanted.co.kr/wd/396715",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.334493",
+    "is_new": true
+  },
+  {
+    "id": "wanted_386847",
+    "site": "Wanted",
+    "title": "재무회계 매니저",
+    "company": "와트니",
+    "link": "https://www.wanted.co.kr/wd/386847",
+    "deadline": "",
+    "hidden_keyword": "재무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.334042",
+    "is_new": true
+  },
+  {
+    "id": "wanted_397305",
+    "site": "Wanted",
+    "title": "IT 운영·내부통제(ITGC) 담당자",
+    "company": "블루개러지(Blue Garage)",
+    "link": "https://www.wanted.co.kr/wd/397305",
+    "deadline": "",
     "hidden_keyword": "회계",
     "category": "Accounting",
-    "scraped_at": "2026-11-21T03:01:51.619308",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.333420",
+    "is_new": true
   },
   {
-    "id": "saramin_55629438",
-    "site": "Saramin",
-    "title": "[호맥] 경영지원부 회계팀 사무보조 신입 모집공고",
-    "company": "(주)호맥",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55629438&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=3e88053d-2708-4179-be4d-7ff78e1c98da",
-    "deadline": "~ 12/20(일)",
+    "id": "wanted_391930",
+    "site": "Wanted",
+    "title": "회계감사부문 기업 전략기획 및 경영관리(성과관리, 원가/수익성분석(관리회계))컨설턴트",
+    "company": "딜로이트(Deloitte)",
+    "link": "https://www.wanted.co.kr/wd/391930",
+    "deadline": "",
     "hidden_keyword": "회계",
     "category": "Accounting",
-    "scraped_at": "2026-11-21T03:01:51.618742",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.332957",
+    "is_new": true
   },
   {
-    "id": "saramin_55598928",
-    "site": "Saramin",
-    "title": "[채용연계형]클라우드 기반 스마트 융합보안 양성과정 37기",
-    "company": "에스케이쉴더스(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55598928&location=ts&searchword=Data+Analyst&searchType=search&paid_fl=n&search_uuid=7dbb7b39-70dd-4986-a8ec-878d1d897cca",
-    "deadline": "12/20 마감",
-    "hidden_keyword": "Data Analyst",
-    "description": "채용공고 상세 쉴더스(주)교육생/에스케이쉴더스(주)교육생 [채용연계형]클라우드 기반 스마트 융합보안 양성과정 37기\n\t  \n\t  정보보안·백신 > 보안, 방화벽, IDS·IPS, 보안컨설팅, 해킹\n\t  \n\t  기획·전략 > 직무·직업 > 앱기획\n기획·전략 > 전문분야 > 데이터분석\nIT개발·데이터 > 직무·직업 > 개발PM\nIT개발·데이터 > 직무·직업 > 기술지원\nIT개발·데이터 > 직무·직업 > 데이터 사이언티스트\nIT개발·데이터 > 직무·직업 > 데이터분석가\nIT개발·데이터 > 직무·직업 > 데이터엔지니어\nIT개발·데이터 > 직무·직업 > 백엔드/서버개발\nIT개발·데이터 > 직무·직업 > 보안관제\nIT개발·데이터 > 직무·직업 > 보안컨설팅\nIT개발·데이터 > 직무·직업 > 앱개발\nIT개발·데이터 > 직무·직업 > 웹개발\nIT개발·데이터 > 직무·직업 > 정보보안\nIT개발·데이터 > 직무·직업 > IT컨설팅\nIT개발·데이터 > 직무·직업 > SE(시스템엔지니어)\nIT개발·데이터 > 전문분야 > 네트워크\nIT개발·데이터 > 전문분야 > 데이터라벨링\nIT개발·데이터 > 전문분야 > 데이터마이닝\nIT개발·데이터 > 전문분야 > 데이터시각화\nIT개발·데이터 > 전문분야 > 딥러닝\nIT개발·데이터 > 전문분야 > 머신러닝\nIT개발·데이터 > 전문분야 > 메타버스\nIT개발·데이터 > 전문분야 > 모의해킹\nIT개발·데이터 > 전문분야 > 빅데이터\nIT개발·데이터 > 전문분야 > 악성코드\nIT개발·데이터 > 전문분야 > 알고리즘\nIT개발·데이터 > 전문분야 > 인프라\nIT개발·데이터 > 전문분야 > 정보통신\nIT개발·데이터 > 전문분야 > 컴퓨터비전\nIT개발·데이터 > 전문분야 > 크로스플랫폼\nIT개발·데이터 > 전문분야 > 클라우드\nIT개발·데이터 > 전문분야 > 클라이언트\nIT개발·데이터 > 전문분야 > AI(인공지능)\nIT개발·데이터 > 전문분야 > DevOps\nIT개발·데이터 > 기술스택 > 임베디드리눅스\nIT개발·데이터 > 기술스택 > 풀스택\nIT개발·데이터 > 기술스택 > AIX\nIT개발·데이터 > 기술스택 > AWS\nIT개발·데이터 > 기술스택 > Docker\nIT개발·데이터 > 기술스택 > Java\nIT개발·데이터 > 기술스택 > Javascript\nIT개발·데이터 > 기술스택 > JPA\nIT개발·데이터 > 기술스택 > Linux\nIT개발·데이터 > 기술스택 > MSSQL\nIT개발·데이터 > 기술스택 > MySQL\nIT개발·데이터 > 기술스택 > NoSQL\nIT개발·데이터 > 기술스택 > PL/SQL\nIT개발·데이터 > 기술스택 > PostgreSQL\nIT개발·데이터 > 기술스택 > Python\nIT개발·데이터 > 기술스택 > React\nIT개발·데이터 > 기술스택 > React-Native\nIT개발·데이터 > 기술스택 > ReactJS\nIT개발·데이터 > 기술스택 > Spring\nIT개발·데이터 > 기술스택 > SpringBoot\nIT개발·데이터 > 기술스택 > SQL\nIT개발·데이터 > 기술스택 > SQLite\nIT개발·데이터 > 기술스택 > Tensorflow\n영업·판매·무역 > 직무·직업 > 네트워크영업\n영업·판매·무역 > 직무·직업 > 보안솔루션영업\n영업·판매·무역 > 직무·직업 > 시스템영업\n영업·판매·무역 > 직무·직업 > IT영업\n연구·R&D > 직무·직업 > 인증심사원\n연구·R&D > 전문분야 > 알고리즘개발\n연구·R&D > 전문분야 > AI(인공지능)\n교육 > 교육과목 > 정보보호교육\n교육 > 교육과목 > 코딩\n\t  \n13486\n\n경기 성남시 분당구 판교로227번길\n \n23",
+    "id": "wanted_390792",
+    "site": "Wanted",
+    "title": "[글로벌나이프/스칸팬] 경영지원 리더",
+    "company": "에이비인터내셔날",
+    "link": "https://www.wanted.co.kr/wd/390792",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.332361",
+    "is_new": true
+  },
+  {
+    "id": "wanted_398037",
+    "site": "Wanted",
+    "title": "경영지원실장 (Head of Corporate Operations)",
+    "company": "아이즈",
+    "link": "https://www.wanted.co.kr/wd/398037",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.331917",
+    "is_new": true
+  },
+  {
+    "id": "wanted_403911",
+    "site": "Wanted",
+    "title": "Accounting Manager",
+    "company": "딥다이브",
+    "link": "https://www.wanted.co.kr/wd/403911",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.331468",
+    "is_new": true
+  },
+  {
+    "id": "wanted_399166",
+    "site": "Wanted",
+    "title": "[AI 네이티브] 경영지원 매니저 (정산·재무, 3년 이상)",
+    "company": "네티",
+    "link": "https://www.wanted.co.kr/wd/399166",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.330847",
+    "is_new": true
+  },
+  {
+    "id": "wanted_403956",
+    "site": "Wanted",
+    "title": "[스탠드오일] 재무회계팀 팀장",
+    "company": "코자",
+    "link": "https://www.wanted.co.kr/wd/403956",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.330392",
+    "is_new": true
+  },
+  {
+    "id": "wanted_369348",
+    "site": "Wanted",
+    "title": "회계·재무·자금 담당자",
+    "company": "이브이에스아그로",
+    "link": "https://www.wanted.co.kr/wd/369348",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.329952",
+    "is_new": true
+  },
+  {
+    "id": "wanted_378970",
+    "site": "Wanted",
+    "title": "연결•자회사결산팀 팀장",
+    "company": "크레이버코퍼레이션",
+    "link": "https://www.wanted.co.kr/wd/378970",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.329520",
+    "is_new": true
+  },
+  {
+    "id": "wanted_397792",
+    "site": "Wanted",
+    "title": "재무팀장",
+    "company": "컴포즈커피",
+    "link": "https://www.wanted.co.kr/wd/397792",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.328948",
+    "is_new": true
+  },
+  {
+    "id": "wanted_403702",
+    "site": "Wanted",
+    "title": "[택스2팀 4파트]세무기장 2~3년차(선릉역)",
+    "company": "선영회계법인",
+    "link": "https://www.wanted.co.kr/wd/403702",
+    "deadline": "",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-21T00:59:39.328508",
+    "is_new": true
+  },
+  {
+    "id": "wanted_399213",
+    "site": "Wanted",
+    "title": "[쿠팡] CS 프로세스 및 시스템 기획 (5년 이상)",
+    "company": "쿠팡",
+    "link": "https://www.wanted.co.kr/wd/399213",
+    "deadline": "",
+    "hidden_keyword": "데이터 분석",
+    "description": "화사 소개 쿠팡은 고객 감동 실현을 위해 존재합니다. 고객들이 \"쿠팡 없이 그동안 어떻게 살았을까?\" 라고 말할 때, 비로소 우리의 미션을 실현하고 있음을 알 수 있습니다. 고객들의 쇼핑과 식사, 생활 전반을 편하게 만들겠다는 유일한 집념으로 쿠팡은 수억 달러 규모의 이커머스 산업 전반의 혁신을 이끌고 있습니다. 쿠팡은 가장 빠르게 성장하는 이커머스 기업 중 하나로, 국내 커머스 업계에서의 독보적인 입지와, 고객 신뢰를 구축했습니다. 쿠팡은 스타트업 문화를 기반으로 한 글로벌 대형 상장사라고 자부합니다. 이것이 창립 당시의 기민함을 유지하며, 신규 서비스를 끊임없이 출시하며 비즈니스를 확장해 나가는 우리의 성장 동력입니다. 쿠팡의 모든 임직원에게는 기업가 정신을 갖추고 새로운 혁신과 이니셔티브를 추진할 수 있는 기회가 주어집니다. 주저 없이 일에 뛰어들어 성과를 이루고자 하는 과감성이, 바로 쿠팡이 일하는 방식의 본질입니다. 쿠팡에서는 여러분 자신, 동료, 팀 그리고 회사 전체가 매일 성장하는 모습을 목격할 것입니다. 쿠팡의 모든 직원은 커머스의 미래를 만들겠다는 쿠팡의 미션에 진심입니다. 우리는 고객의 문제를 해결해 나가고, 전통적인 관념과 통념에 맞서며 실현 가능한 한계를 뛰어넘고 있습니다. 고가용성 (always-on) 과 최첨단의 앞선 기술 (high-tech), 초연결사회 (hyper-connected world) 에서의 놀라운 업무 경험을 원하신다면, 지금 바로 쿠팡에 합류하세요. 팀 소개 Escalations PMO는 CS Escalation 조직의 안정적인 운영을 지원하며, 고객 이슈 및 VOC 기반의 운영 현황 분석을 통해 데이터 기반 의사결정을 지원하고 다양한 프로그램 및 프로젝트를 기획 및 수행합니다. 주요 운영 지표와 에스컬레이션 데이터를 분석하여 조직의 운영 현황을 파악하고, 고객 서비스(CS) 개선 관점에서 업무 프로세스 및 정책 개선 과제를 발굴 및 추진합니다. 또한 업무 표준화와 시스템 개선을 통해 운영 효율성을 높이고, 고객 만족도 향상과 리스크 최소화에 기여합니다. 나아가 데이터 및 AI 기술을 활용한 업무 자동화와 운영 고도화 방안을 발굴하여 CS Escalation 조직의 생산성과 대응 품질을 향상시키고, 지속적인 운영 개선을 지원합니다. 주요업무 고객 서비스 전반 분석 및 서비스 개선 과제 발굴·기획 데이터 기반 의사결정 지원 및 프로젝트 기획 SQL/Python 기반 데이터 추출, 분석 및 운영 리포팅 생성형 AI를 활용한 업무 자동화 및 운영 효율화 기획 및 실무 LLM(OpenAI, Claude, Gemini 등)을 활용한 Workflow 및 프로세스 개선 자격요건 •\t데이터 분석 및 업무 개선 프로젝트 수행 경력 3년이상 고객 서비스 개선 또는 서비스 기획 경력 3~5년 이상 SQL을 활용한 데이터 분석 및 인사이트 도출 경험 Python 또는 데이터 자동화 도구 활용 경험 생성형 AI(LLM)를 업무에 적용하거나 자동화 프로젝트를 수행한 경험 다양한 이해관계자와 원활하게 협업할 수 있는 커뮤니케이션 역량 상세 정보 더 보기\n주요업무 고객 서비스 전반 분석 및 서비스 개선 과제 발굴·기획 데이터 기반 의사결정 지원 및 프로젝트 기획 SQL/Python 기반 데이터 추출, 분석 및 운영 리포팅 생성형 AI를 활용한 업무 자동화 및 운영 효율화 기획 및 실무 LLM(OpenAI, Claude, Gemini 등)을 활용한 Workflow 및 프로세스 개선\n자격요건 •\t데이터 분석 및 업무 개선 프로젝트 수행 경력 3년이상 고객 서비스 개선 또는 서비스 기획 경력 3~5년 이상 SQL을 활용한 데이터 분석 및 인사이트 도출 경험 Python 또는 데이터 자동화 도구 활용 경험 생성형 AI(LLM)를 업무에 적용하거나 자동화 프로젝트를 수행한 경험 다양한 이해관계자와 원활하게 협업할 수 있는 커뮤니케이션 역량",
     "data_relevance": {
       "matched": true,
-      "score": 2,
+      "score": 4,
       "matched_keywords": [
         "SQL",
-        "Python"
+        "Python",
+        "Automation",
+        "LLM / AI Agent"
       ],
       "matched_roles": [
         "Data Analyst"
@@ -286,21 +792,175 @@
       "reason": "관련 직무/JD 확인"
     },
     "category": "Data",
-    "scraped_at": "2026-11-19T02:59:47.161306",
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.327852",
+    "last_seen_at": "2026-12-21T00:59:39.327855+00:00",
+    "is_new": true
   },
   {
-    "id": "saramin_55351755",
-    "site": "Saramin",
-    "title": "[삼성MNS] 영업관리 및 총무 부문 신입 채용",
-    "company": "(주)삼성엠앤에스",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55351755&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=fd3251ac-4ff3-4ca0-8acf-c3b4a4d04dd6",
-    "deadline": "~ 12/20(일)",
+    "id": "wanted_403986",
+    "site": "Wanted",
+    "title": "Data Analytics Engineer",
+    "company": "리디(RIDI)",
+    "link": "https://www.wanted.co.kr/wd/403986",
+    "deadline": "",
+    "hidden_keyword": "Data Analytics Engineer",
+    "description": "데이터분석팀은 리디와 글로벌 웹툰 플랫폼 만타의 제품 방향을 데이터로 제안하고 검증하는 팀입니다. 무엇을 만들지, 무엇이 잘 작동하는지를 지표로 정의하고, 분석에서 출발한 개선 과제를 제품 조직에 직접 제안합니다. AI를 활용하여 분석하는 방식 자체도 다시 설계하고 있습니다. 누구나 데이터를 직접 조회하고, AI에게 물어도 믿을 수 있는 답을 얻는 환경을 목표로 첫 기반을 다져 왔고, 이를 본격적으로 고도화하고자 Data Analytics Engineer 를 보시고 있습니다. 적극적으로 AI를 활용하여, 전사 데이터 분석 시스템의 신뢰도와 품질을 높일 분을 모십니다. 주요업무 • 리디/만타의 제품 맥락을 빠르게 파악하고, 제품 헬스체크와 기능 성과 분석(전환, 리텐션, 세션, 기능 사용, A/B 테스트)을 수행해 기능 개선 방향을 제시합니다. • 제품과 신사업의 핵심 지표를 하나의 기준으로 정의하고 모델링해 데이터 마트와 시맨틱 레이어를 구축합니다. 이벤트 정의 자동화와 로깅 표준화까지 더해, 현업이 이벤트 설계부터 데이터 조회까지 직접 할 수 있는 셀프서비스 환경으로 전환합니다. • 지표 정의와 실험·분석 결과를 AI 에이전트가 검색하고 재사용할 수 있도록 구조화합니다. AI가 답하는 데이터의 신뢰도를 지속적으로 모니터링하며 고도화합니다. • 제품 데이터를 선제적으로 분석해 고객 이탈 신호 같은 기회와 리스크를 먼저 발견하고, 개선 과제를 제안합니다. 자격요건 • 데이터 분석 또는 분석 엔지니어링 분야에서 7년 이상 경력이 있으며, 이 중 3년 이상 제품 분석을 해 보신 분 • 데이터 마트나 지표 모델을 설계·표준화해, 현업이 직접 데이터를 활용하는 환경을 만들어 보신 분 • Airflow 등 워크플로 도구를 활용해 분석 파이프라인을 구축하고 운영해 보신 분 • A/B 테스트 설계와 통계적 해석이 필요한 프로젝트를 리딩해 보신 분 • 여러 조직 간 지표 정의를 조율해 합의를 이끌고, 이를 운영해 보신 분 상세 정보 더 보기\n주요업무 • 리디/만타의 제품 맥락을 빠르게 파악하고, 제품 헬스체크와 기능 성과 분석(전환, 리텐션, 세션, 기능 사용, A/B 테스트)을 수행해 기능 개선 방향을 제시합니다. • 제품과 신사업의 핵심 지표를 하나의 기준으로 정의하고 모델링해 데이터 마트와 시맨틱 레이어를 구축합니다. 이벤트 정의 자동화와 로깅 표준화까지 더해, 현업이 이벤트 설계부터 데이터 조회까지 직접 할 수 있는 셀프서비스 환경으로 전환합니다. • 지표 정의와 실험·분석 결과를 AI 에이전트가 검색하고 재사용할 수 있도록 구조화합니다. AI가 답하는 데이터의 신뢰도를 지속적으로 모니터링하며 고도화합니다. • 제품 데이터를 선제적으로 분석해 고객 이탈 신호 같은 기회와 리스크를 먼저 발견하고, 개선 과제를 제안합니다.\n자격요건 • 데이터 분석 또는 분석 엔지니어링 분야에서 7년 이상 경력이 있으며, 이 중 3년 이상 제품 분석을 해 보신 분 • 데이터 마트나 지표 모델을 설계·표준화해, 현업이 직접 데이터를 활용하는 환경을 만들어 보신 분 • Airflow 등 워크플로 도구를 활용해 분석 파이프라인을 구축하고 운영해 보신 분 • A/B 테스트 설계와 통계적 해석이 필요한 프로젝트를 리딩해 보신 분 • 여러 조직 간 지표 정의를 조율해 합의를 이끌고, 이를 운영해 보신 분",
+    "data_relevance": {
+      "matched": true,
+      "score": 6,
+      "matched_keywords": [
+        "Pipeline",
+        "Airflow",
+        "GA4 / Event Tracking",
+        "Experiment",
+        "Automation",
+        "LLM / AI Agent"
+      ],
+      "matched_roles": [
+        "Data Analytics Engineer",
+        "Analytics Engineer",
+        "Data Analyst"
+      ],
+      "jd_status": "available",
+      "reason": "관련 직무/JD 확인"
+    },
+    "category": "Data",
+    "scraped_at": "2026-12-21T00:59:39.327328",
+    "last_seen_at": "2026-12-21T00:59:39.327333+00:00",
+    "is_new": true
+  },
+  {
+    "id": "wanted_390899",
+    "site": "Wanted",
+    "title": "Data Analytics (리더)",
+    "company": "티맵모빌리티",
+    "link": "https://www.wanted.co.kr/wd/390899",
+    "deadline": "",
+    "hidden_keyword": "Data Analyst",
+    "description": "20년 이상 쌓아온 신뢰 위에, 모빌리티 라이프의 새로운 기준을 만듭니다. 티맵모빌리티는 20년 이상 축적해온 서비스 운영 노하우와 방대한 이동 데이터를 기반으로, 늘 그래왔듯 사람들의 이동을 더 나은 방향으로 안내하는 새로운 모빌리티 기준을 만들어가고 있습니다. 대한민국 No.1 내비이자 ‘국민 내비’로 자리 잡은 내비게이션 서비스를 중심으로 우리는 이동 전·중·후의 모든 순간을 하나의 경험으로 연결하고 있습니다. ‘카 라이프’, ‘어디갈까’, ‘로컬 맛집’, ‘AI Voice Agent’ 등은, 티맵모빌리티가 보유한 독보적인 이동 데이터를 기반으로, 사용자의 일상과 이동을 더 똑똑하고 편리하게 변화시키는 서비스들입니다. 실제 이동 데이터를 기반으로 한 믿을 수 있는 정보, 차 안에서 AI 에이전트와 자연스럽게 이어지는 대화형 안내 경험, 그리고 사용자의 취향과 맥락을 반영한 장소 추천 기능까지— 티맵은 일상에 스며든 이동 속 숨은 가치를 찾아 연결하는 스마트 모빌리티 플랫폼으로 진화하고 있습니다. 시대가 요구하는 모빌리티의 새로운 길을 찾고 제시하는 일. 그 여정에 함께할 동료를 기다립니다. 주요업무 • 분석팀 리딩 및 조직을 운영합니다. (팀원 코칭, 우선순위 설정, 성과 관리, 로드맵 제시 등) • 데이터 기반 문제 정의 및 해결을 통한 프로덕트 개선을 지원합니다. • 사용자 행동 분석, 퍼널 분석, 실험(AB Test) 설계 등 데이터 기반 인사이트를 도출합니다. • 주요 KPI 지표 정의 및 관리 체계 설계, 비즈니스 성과를 추적합니다. • 다양한 조직(PO, 개발, 사업, 디자인 등)과 협업하여 데이터 기반 의사결정 문화를 확산합니다. • 내부 데이터 상품 기획 및 외부 데이터 기반 사업 기회를 발굴 및 지원합니다. 자격요건 • 데이터 분석 및 관련 경력 10년 이상이거나 이에 준하는 경험을 보유하신 분 • 분석/데이터 기반 조직의 리딩 경험을 3년 이상 보유하신 분 • 복잡한 문제를 정량적으로 정의하고 해결한 경험을 보유하신 분 • 데이터 기반의 프로덕트 개선 사례를 보유하신 분 • 데이터의 가치 발견 및 이를 기반으로 한 데이터 기획/사업화 경험을 보유하신 분 • 높은 수준의 통계적 분석, 실험 설계(AB Test) 경험을 보유하신 분 • SQL, Python, Scala 등 분석 도구 능숙한 활용 경험을 보유하신 분 • 데이터 시각화 툴(Superset, DataBricks 등) 활용 역량을 보유하신 분 • 원활한 의사소통으로 협업이 가능하신 분 상세 정보 더 보기\n주요업무 • 분석팀 리딩 및 조직을 운영합니다. (팀원 코칭, 우선순위 설정, 성과 관리, 로드맵 제시 등) • 데이터 기반 문제 정의 및 해결을 통한 프로덕트 개선을 지원합니다. • 사용자 행동 분석, 퍼널 분석, 실험(AB Test) 설계 등 데이터 기반 인사이트를 도출합니다. • 주요 KPI 지표 정의 및 관리 체계 설계, 비즈니스 성과를 추적합니다. • 다양한 조직(PO, 개발, 사업, 디자인 등)과 협업하여 데이터 기반 의사결정 문화를 확산합니다. • 내부 데이터 상품 기획 및 외부 데이터 기반 사업 기회를 발굴 및 지원합니다.\n자격요건 • 데이터 분석 및 관련 경력 10년 이상이거나 이에 준하는 경험을 보유하신 분 • 분석/데이터 기반 조직의 리딩 경험을 3년 이상 보유하신 분 • 복잡한 문제를 정량적으로 정의하고 해결한 경험을 보유하신 분 • 데이터 기반의 프로덕트 개선 사례를 보유하신 분 • 데이터의 가치 발견 및 이를 기반으로 한 데이터 기획/사업화 경험을 보유하신 분 • 높은 수준의 통계적 분석, 실험 설계(AB Test) 경험을 보유하신 분 • SQL, Python, Scala 등 분석 도구 능숙한 활용 경험을 보유하신 분 • 데이터 시각화 툴(Superset, DataBricks 등) 활용 역량을 보유하신 분 • 원활한 의사소통으로 협업이 가능하신 분",
+    "data_relevance": {
+      "matched": true,
+      "score": 5,
+      "matched_keywords": [
+        "SQL",
+        "Python",
+        "Experiment",
+        "Funnel",
+        "LLM / AI Agent"
+      ],
+      "matched_roles": [
+        "Data Analyst"
+      ],
+      "jd_status": "available",
+      "reason": "관련 직무/JD 확인"
+    },
+    "category": "Data",
+    "scraped_at": "2026-12-21T00:59:39.326867",
+    "last_seen_at": "2026-12-21T00:59:39.326873+00:00",
+    "is_new": true
+  },
+  {
+    "id": "wanted_298250",
+    "site": "Wanted",
+    "title": "Data Analyst (마켓 인사이트, 주니어)",
+    "company": "힐링페이퍼(강남언니)",
+    "link": "https://www.wanted.co.kr/wd/298250",
+    "deadline": "",
+    "hidden_keyword": "Data Analyst",
+    "description": "#더 좋은 의료미용 서비스를 누구나 누릴 수 있게 힐링페이퍼는 누구나 자신에게 맞는 병원과 의사를 만날 수 있도록 미용의료 시장을 혁신합니다. 우리는 시술 후기, 가격 등 정확하고 믿을 수 있는 정보로 미용의료 시장을 투명하게 바꿔나갑니다. 현재, 한국·일본·태국 등 전 세계 950만 명 이상의 사람들이 강남언니를 통해 자신에게 맞는 병원과 의사를 선택하고 있습니다. 힐링페이퍼는 단순한 정보 제공을 넘어, 미용의료 시장의 패러다임을 새롭게 제시합니다. 힐링페이퍼는 2023년 흑자 전환을 이루며, 더 큰 도약을 위한 준비를 마쳤습니다. 이제 우리는 한국을 넘어, 글로벌 No.1 미용의료 플랫폼을 향해 빠르게 나아갑니다. 미용의료 시장의 새로운 기준을 세우는 글로벌 서비스를 만들고 싶다면, 힐링페이퍼와 함께하세요. ＜함께할 팀을 소개해요＞ • 분석팀은 강남언니가 데이터를 바탕으로 더 나은 의사결정을 할 수 있도록 구조를 설계하고 연결해요. • 숫자를 넘어 고객의 여정을 이해하고, 문제를 해결하는 데 집중해요. • 제품, 마케팅, 영업 등 다양한 팀과 긴밀히 협업하며, 함께 더 나은 방향을 만들기 위해 노력해요. ＜이런 경험과 성장을 할 수 있어요＞ • 본인이 분석한 인사이트가 매출로 이어지는 과정을 직접 경험할 수 있어요. • 트렌드 분석부터 상품 출시까지 전 과정을 주도하며 데이터 상품을 만드는 경험을 쌓을 수 있어요. • 미용·의료 시장을 직접 파고들어 도메인 전문성을 쌓을 수 있어요. 주요업무 • 강남언니 플랫폼 데이터를 분석해 미용·의료 트렌드를 파악할 수 있는 데이터 프로덕트를 설계하고, 대시보드와 리포트로 직접 구현해 출시해요. • 고객 인터뷰와 설문을 통해 고객사의 핵심 질문과 니즈를 정의하고, 이를 바탕으로 상품의 범위와 구성을 설계해요. • 강남언니 데이터와 제휴 데이터를 기반으로 미용·의료 시장의 트렌드를 분석하고 주요 변화를 찾아요. • 상품을 안정적으로 운영하고 확장할 수 있도록 리포트 항목, 데이터 구조, 지표 정의를 표준화하고 관리해요. 자격요건 • 데이터 분석, 리서치 또는 기획 경력 3년 이상이신 분 • 데이터로 트렌드를 해석하고 그 결과를 문장으로 설명해 보신 분 • 미용/의료 분야에 관심이 있으신 분 • SQL로 데이터를 추출하고 검증할 수 있으신 분 상세 정보 더 보기\n주요업무 • 강남언니 플랫폼 데이터를 분석해 미용·의료 트렌드를 파악할 수 있는 데이터 프로덕트를 설계하고, 대시보드와 리포트로 직접 구현해 출시해요. • 고객 인터뷰와 설문을 통해 고객사의 핵심 질문과 니즈를 정의하고, 이를 바탕으로 상품의 범위와 구성을 설계해요. • 강남언니 데이터와 제휴 데이터를 기반으로 미용·의료 시장의 트렌드를 분석하고 주요 변화를 찾아요. • 상품을 안정적으로 운영하고 확장할 수 있도록 리포트 항목, 데이터 구조, 지표 정의를 표준화하고 관리해요.\n자격요건 • 데이터 분석, 리서치 또는 기획 경력 3년 이상이신 분 • 데이터로 트렌드를 해석하고 그 결과를 문장으로 설명해 보신 분 • 미용/의료 분야에 관심이 있으신 분 • SQL로 데이터를 추출하고 검증할 수 있으신 분",
+    "data_relevance": {
+      "matched": true,
+      "score": 1,
+      "matched_keywords": [
+        "SQL"
+      ],
+      "matched_roles": [
+        "Data Analyst"
+      ],
+      "jd_status": "available",
+      "reason": "관련 직무/JD 확인"
+    },
+    "category": "Data",
+    "scraped_at": "2026-12-21T00:59:39.326207",
+    "last_seen_at": "2026-12-21T00:59:39.326211+00:00",
+    "is_new": true
+  },
+  {
+    "id": "wanted_392618",
+    "site": "Wanted",
+    "title": "Business Analyst",
+    "company": "브레이브모바일(숨고,Soomgo)",
+    "link": "https://www.wanted.co.kr/wd/392618",
+    "deadline": "",
+    "hidden_keyword": "Data Analyst",
+    "description": "모두의 더 나은 삶을 위한 연결을 만듭니다 사람과 사람을 연결하며 우리 일상에 더 큰 변화를 만들어갈 숨고의 다음 여정을 함께할 동료를 기다립니다. [포지션 정보] • 소속 팀: Growth Strategy Team • 고용 형태: 정규직 (3개월 수습 기간) • 근무 시간: 주 5일 (월~금), 탄력근무제 운영 (오전 8시~11시 자율 출근), 주 40시간 근무제 운영 [숨고 합류 여정] • 제출 서류: 경력 중심의 이력서, 포트폴리오 (필수), 자기소개서 (선택) • 채용 과정: 서류 전형 ＞ 1차 인터뷰 ＞ 2차 인터뷰 ＞ 레퍼런스 체크 ＞ 처우 협의 ＞ 최종 합격 (채용 프로세스는 내부 상황에 따라 변경될 수 있습니다) • 전형 과정에서 인터뷰 전형 이후 레퍼런스 체크가 진행될 수 있습니다 (총 경력 5년 이상 필수 진행) • 숨고 및 지원자의 상황에 따라 전형 절차는 달라질 수 있습니다 주요업무 [기술 스택 & 사용 툴] • SQL, BigQuery, Redash, Tableau, Amplitude, Python, Jupyter, Git, Slack, Notion, Confluence, Jira [합류 직후 이런 일을 해요] • 고수 및 신사업 등 핵심 비즈니스 영역에 대한 분석을 End to End로 담당합니다 • 전략적인 의사결정을 지원할 수 있는 예측 모델 개발부터 신규 비즈니스 initiative 검증에 이르는 일련의 과정을 수행합니다 • 비즈니스 핵심 지표에 대한 분석을 통해 회사의 사업 현황을 진단하고, 이슈를 선제적으로 발견하여 이를 개선할 수 있는 인사이트를 도출합니다 [장기적으로 이런 일도 할 수 있어요] • 비즈니스 문제를 효율적으로 해결하기 위한 데이터 분석 기법을 선제적으로 제안합니다 • 생성형 AI 에이전트를 활용하여, 다양한 분석 업무의 자동화 및 효율화를 진행합니다 자격요건 • 1년 이상의 IT산업의 인하우스 데이터 분석가 경험을 포함하여 총 4년 이상의 유관 경험을 보유하신 분 • O2O, 커머스 등 유관 업계에서의 경험이 있으시거나 이에 준하는 높은 이해도를 보유하신 분 • 비즈니스에 대한 깊은 이해도를 기반으로 임팩트 있는 인사이트를 도출해 본 경험이 있으신 분 • 높은 수준의 SQL 활용 능력을 바탕으로 원하는 데이터를 추출하고 분석할 수 있으신 분 • C-Level, 데이터 비전문가 등 다양한 배경의 이해관계자들과 원만한 커뮤니케이션이 가능하신 분 상세 정보 더 보기\n주요업무 [기술 스택 & 사용 툴] • SQL, BigQuery, Redash, Tableau, Amplitude, Python, Jupyter, Git, Slack, Notion, Confluence, Jira [합류 직후 이런 일을 해요] • 고수 및 신사업 등 핵심 비즈니스 영역에 대한 분석을 End to End로 담당합니다 • 전략적인 의사결정을 지원할 수 있는 예측 모델 개발부터 신규 비즈니스 initiative 검증에 이르는 일련의 과정을 수행합니다 • 비즈니스 핵심 지표에 대한 분석을 통해 회사의 사업 현황을 진단하고, 이슈를 선제적으로 발견하여 이를 개선할 수 있는 인사이트를 도출합니다 [장기적으로 이런 일도 할 수 있어요] • 비즈니스 문제를 효율적으로 해결하기 위한 데이터 분석 기법을 선제적으로 제안합니다 • 생성형 AI 에이전트를 활용하여, 다양한 분석 업무의 자동화 및 효율화를 진행합니다\n자격요건 • 1년 이상의 IT산업의 인하우스 데이터 분석가 경험을 포함하여 총 4년 이상의 유관 경험을 보유하신 분 • O2O, 커머스 등 유관 업계에서의 경험이 있으시거나 이에 준하는 높은 이해도를 보유하신 분 • 비즈니스에 대한 깊은 이해도를 기반으로 임팩트 있는 인사이트를 도출해 본 경험이 있으신 분 • 높은 수준의 SQL 활용 능력을 바탕으로 원하는 데이터를 추출하고 분석할 수 있으신 분 • C-Level, 데이터 비전문가 등 다양한 배경의 이해관계자들과 원만한 커뮤니케이션이 가능하신 분",
+    "data_relevance": {
+      "matched": true,
+      "score": 4,
+      "matched_keywords": [
+        "SQL",
+        "Python",
+        "Automation",
+        "LLM / AI Agent"
+      ],
+      "matched_roles": [
+        "Data Analyst"
+      ],
+      "jd_status": "available",
+      "reason": "관련 직무/JD 확인"
+    },
+    "category": "Data",
+    "scraped_at": "2026-12-21T00:59:39.325673",
+    "last_seen_at": "2026-12-21T00:59:39.325677+00:00",
+    "is_new": true
+  },
+  {
+    "id": "linkareer_366647",
+    "site": "Linkareer",
+    "title": "[오로라월드] 총무 담당자 채용",
+    "company": "오로라월드",
+    "link": "https://linkareer.com/activity/366647",
+    "deadline": "OPEN",
     "hidden_keyword": "총무",
     "category": "HR",
-    "scraped_at": "2026-10-22T00:30:43.619147",
-    "is_new": false
+    "scraped_at": "2026-12-21T00:59:39.325112",
+    "is_new": true
+  },
+  {
+    "id": "linkareer_371396",
+    "site": "Linkareer",
+    "title": "[신성통상] ZIOZIA BM 경력 채용",
+    "company": "신성통상",
+    "link": "https://linkareer.com/activity/371396",
+    "deadline": "OPEN",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.324653",
+    "is_new": true
+  },
+  {
+    "id": "linkareer_366945",
+    "site": "Linkareer",
+    "title": "[인동에프엔] 경력 수시 채용 [E-BIZ(입점몰)]",
+    "company": "인동에프엔",
+    "link": "https://linkareer.com/activity/366945",
+    "deadline": "OPEN",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.324049",
+    "is_new": true
+  },
+  {
+    "id": "linkareer_363580",
+    "site": "Linkareer",
+    "title": "[미래엔] 성인 단행본(논픽션) 기획편집자 경력직 채용(3년 이상)",
+    "company": "미래엔",
+    "link": "https://linkareer.com/activity/363580",
+    "deadline": "OPEN",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-21T00:59:39.323617",
+    "is_new": true
   },
   {
     "id": "linkareer_372311",
@@ -312,7 +972,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-20T00:22:02.956360",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55878203",
@@ -324,7 +984,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-20T00:22:02.680032",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "incruit_2612180003469",
@@ -2274,7 +2934,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-18T01:11:52.420320",
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -2311,18 +2971,6 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-18T01:11:52.418796",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55863657",
-    "site": "Saramin",
-    "title": "HR 인턴십 모집",
-    "company": "(주)에스엠엔터테인먼트",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55863657&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=84dae043-d30f-4f29-ac61-1bb83e293bc0",
-    "deadline": "~ 12/22(화)",
-    "hidden_keyword": "HRD",
-    "category": "HR",
-    "scraped_at": "2026-12-18T01:11:52.418292",
     "is_new": false
   },
   {
@@ -17045,18 +17693,6 @@
     "is_new": false
   },
   {
-    "id": "saramin_55781230",
-    "site": "Saramin",
-    "title": "2026년 신입사원 채용 (영업지원 AR/기술엔지니어)",
-    "company": "키엔스코리아(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781230&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=7fad6406-53c4-4a66-98c2-9f7b7aae6de2",
-    "deadline": "~ 12/22(화)",
-    "hidden_keyword": "채용",
-    "category": "HR",
-    "scraped_at": "2026-12-09T06:22:18.883871",
-    "is_new": false
-  },
-  {
     "id": "saramin_55787561",
     "site": "Saramin",
     "title": "(주)세니온 경영지원팀 총무 신입 채용 공고",
@@ -19455,18 +20091,6 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-08T07:28:04.122106",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55783945",
-    "site": "Saramin",
-    "title": "인사팀 신입직원 채용",
-    "company": "유안타증권(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783945&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=1841baed-1cd8-4634-91b1-151fe3feb243",
-    "deadline": "~ 12/22(화)",
-    "hidden_keyword": "인사",
-    "category": "HR",
-    "scraped_at": "2026-12-08T07:28:04.002383",
     "is_new": false
   },
   {
@@ -28719,7 +29343,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-02T17:14:00.485077",
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -31227,7 +31851,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.837951",
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -31251,7 +31875,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.830096",
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -31275,7 +31899,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.822482",
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -33234,7 +33858,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-29T02:56:27.996449",
-    "last_seen_at": "2026-11-29T02:56:27.996453+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -44224,18 +44848,6 @@
     "is_new": false
   },
   {
-    "id": "saramin_55646840",
-    "site": "Saramin",
-    "title": "2026년 삼구아이앤씨 SK하이닉스 용인캠퍼스 경영지원팀 신입 채용",
-    "company": "(주)삼구아이앤씨",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55646840&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=883efd00-c758-4403-8dfc-202af3ade188",
-    "deadline": "~ 12/22(화)",
-    "hidden_keyword": "HRD",
-    "category": "HR",
-    "scraped_at": "2026-11-24T05:48:00.698559",
-    "is_new": false
-  },
-  {
     "id": "saramin_55641855",
     "site": "Saramin",
     "title": "강서바른세상병원 HR/인사노무 담당 신입 채용 공고",
@@ -45090,7 +45702,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-23T02:15:45.430771",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -60937,7 +61549,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.324817",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -60969,7 +61581,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.324396",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61056,7 +61668,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.323082",
-    "last_seen_at": "2026-11-14T02:05:19.323087+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61177,7 +61789,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.321559",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61206,7 +61818,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.321146",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61361,7 +61973,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.319005",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61486,7 +62098,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.316903",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61515,7 +62127,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.316563",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61546,7 +62158,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.316230",
-    "last_seen_at": "2026-11-29T02:54:38.287095+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -61572,7 +62184,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-14T02:05:19.315842",
-    "last_seen_at": "2026-11-14T02:05:19.315844+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -81268,7 +81880,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-10-31T01:21:47.000707",
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00",
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00",
     "is_new": false
   },
   {
@@ -81636,7 +82248,7 @@
     "category": "Data",
     "scraped_at": "2026-10-28T01:03:49.268258",
     "is_new": false,
-    "last_seen_at": "2026-12-20T00:20:27.274637+00:00"
+    "last_seen_at": "2026-12-21T00:57:54.074890+00:00"
   },
   {
     "id": "saramin_55393440",
@@ -82044,30 +82656,6 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-10-24T00:21:25.159234",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55378920",
-    "site": "Saramin",
-    "title": "자동차 부품 제조업 사무보조 및 총무 담당 모집",
-    "company": "이씨아이(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55378920&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=5f338335-8306-48bc-b517-c0b1290d3a6a",
-    "deadline": "~ 12/22(화)",
-    "hidden_keyword": "총무",
-    "category": "HR",
-    "scraped_at": "2026-10-24T00:21:25.137457",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55375300",
-    "site": "Saramin",
-    "title": "[스튜디오비사이드] 회계/총무 담당자 채용",
-    "company": "주식회사 스튜디오비사이드",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55375300&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=72890022-d3de-4284-81f1-e06b36bffb41",
-    "deadline": "~ 12/22(화)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-10-24T00:21:25.133563",
     "is_new": false
   },
   {
