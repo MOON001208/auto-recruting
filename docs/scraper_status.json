@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-24T02:07:42.918199+00:00",
+  "checked_at": "2026-12-25T02:03:48.607294+00:00",
   "sites": {
     "Saramin": {
-      "status": "degraded",
-      "collected": 453,
+      "status": "ok",
+      "collected": 477,
       "attempts": 28,
-      "failures": 2,
-      "reason": "ConnectTimeout"
+      "failures": 0,
+      "reason": ""
     },
     "JobKorea": {
       "status": "ok",
@@ -17,14 +17,14 @@
     },
     "Linkareer": {
       "status": "ok",
-      "collected": 18,
+      "collected": 19,
       "attempts": 29,
       "failures": 0,
       "reason": ""
     },
     "Incruit": {
       "status": "degraded",
-      "collected": 8,
+      "collected": 9,
       "attempts": 6,
       "failures": 3,
       "reason": "ConnectTimeout"
