@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T02:03:48.607294+00:00",
+  "checked_at": "2026-12-26T01:59:42.969711+00:00",
   "sites": {
     "Saramin": {
       "status": "ok",
@@ -10,14 +10,14 @@
     },
     "JobKorea": {
       "status": "ok",
-      "collected": 245,
+      "collected": 243,
       "attempts": 28,
       "failures": 0,
       "reason": ""
     },
     "Linkareer": {
       "status": "ok",
-      "collected": 19,
+      "collected": 17,
       "attempts": 29,
       "failures": 0,
       "reason": ""
