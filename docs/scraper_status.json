@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-26T01:59:42.969711+00:00",
+  "checked_at": "2026-12-27T01:10:40.533969+00:00",
   "sites": {
     "Saramin": {
       "status": "ok",
-      "collected": 477,
+      "collected": 476,
       "attempts": 28,
       "failures": 0,
       "reason": ""
     },
     "JobKorea": {
       "status": "ok",
-      "collected": 243,
+      "collected": 246,
       "attempts": 28,
       "failures": 0,
       "reason": ""
     },
     "Linkareer": {
       "status": "ok",
-      "collected": 17,
+      "collected": 18,
       "attempts": 29,
       "failures": 0,
       "reason": ""

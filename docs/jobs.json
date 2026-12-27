@@ -1,5 +1,101 @@
 [
   {
+    "id": "saramin_55916242",
+    "site": "Saramin",
+    "title": "[넷마블] 2027 채용전환형 인턴십 #2 (경영지원)",
+    "company": "넷마블(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55916242&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=b14fa939-78d6-48e5-add0-0b05248549bc",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "HRD",
+    "category": "HR",
+    "scraped_at": "2026-12-24T02:09:53.351287",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55895822",
+    "site": "Saramin",
+    "title": "(주)농심 출고직 채용(춘천)",
+    "company": "(주)농심",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55895822&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=fe01acf8-800c-4fc3-bcc0-c7be9a3b0e27",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-23T02:00:58.677606",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55890362",
+    "site": "Saramin",
+    "title": "2027년도 (주)한주 신규직원 채용 (품질관리)",
+    "company": "(주)한주",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55890362&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=fe01acf8-800c-4fc3-bcc0-c7be9a3b0e27",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "채용",
+    "category": "HR",
+    "scraped_at": "2026-12-23T02:00:58.676893",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55881706",
+    "site": "Saramin",
+    "title": "2027. 03. 01.부 한남대학교 정규직원 채용(일행,전산,안전)",
+    "company": "(학)대전기독학원",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881706&location=ts&searchword=%EA%B2%B0%EC%82%B0&searchType=search&paid_fl=n&search_uuid=ee41c363-6fcf-40cb-b0d3-41799088345f",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "결산",
+    "category": "Accounting",
+    "scraped_at": "2026-12-23T02:00:58.673697",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55828377",
+    "site": "Saramin",
+    "title": "세무법인 삼호 거래처 기장관리 신입 채용 (내근)",
+    "company": "세무법인삼호 남부지점",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55828377&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=82a8e115-6dce-4889-b1ef-9e4bbb3e2d94",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "세무",
+    "category": "Accounting",
+    "scraped_at": "2026-12-14T09:52:08.746209",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55832600",
+    "site": "Saramin",
+    "title": "회계 및 경리 업무직 모집",
+    "company": "뉴월드쉬핑(주)",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832600&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=80345d0c-3b70-40d1-86fc-393614781e44",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-12-14T09:52:08.742019",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55783908",
+    "site": "Saramin",
+    "title": "사업팀(입출고 전산관리 및 협회 사무업무) 신입직 채용",
+    "company": "한국장류협동조합",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783908&location=ts&searchword=%EA%B2%B0%EC%82%B0&searchType=search&paid_fl=n&search_uuid=7066fe63-d84f-4c7e-9923-afb10b43529e",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "결산",
+    "category": "Accounting",
+    "scraped_at": "2026-12-09T06:22:18.879746",
+    "is_new": false
+  },
+  {
+    "id": "saramin_55697929",
+    "site": "Saramin",
+    "title": "회계 / 총무/ 관리팀 -신입 1명채용",
+    "company": "(주)나브텍",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55697929&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=2cfebcbc-7d66-4632-af9d-fb854ce804b8",
+    "deadline": "~ 12/28(월)",
+    "hidden_keyword": "회계",
+    "category": "Accounting",
+    "scraped_at": "2026-11-29T02:56:27.792587",
+    "is_new": false
+  },
+  {
     "id": "saramin_55921156",
     "site": "Saramin",
     "title": "Data Analytics Engineer",
@@ -27,7 +123,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-24T02:09:53.348793",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -56,7 +152,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-24T02:09:53.348315",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -83,7 +179,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-24T02:09:53.347649",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -148,7 +244,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-19T01:03:43.359000",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -320,64 +416,40 @@
     "is_new": false
   },
   {
-    "id": "saramin_55678566",
-    "site": "Saramin",
-    "title": "세무사사무실 사원 채용합니다(11월-12월)",
-    "company": "위너스세무회계",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55678566&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=a9be0e33-e8b3-487e-b5e1-2ec179ac1907",
-    "deadline": "~ 12/26(토)",
-    "hidden_keyword": "세무",
-    "category": "Accounting",
-    "scraped_at": "2026-12-23T02:00:58.673036",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55675738",
-    "site": "Saramin",
-    "title": "관리부 인사/총무 신입사원 모집",
-    "company": "일진에이테크(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55675738&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=0951ea7d-930f-4f0c-9804-607592279443",
-    "deadline": "~ 12/26(토)",
-    "hidden_keyword": "인사",
+    "id": "linkareer_373482",
+    "site": "Linkareer",
+    "title": "[대동도어] 품질관리팀 부품검사 경력직 채용",
+    "company": "대동도어",
+    "link": "https://linkareer.com/activity/373482",
+    "deadline": "OPEN",
+    "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-12-06T02:58:50.655283",
-    "is_new": false
+    "scraped_at": "2026-12-27T01:13:00.425538",
+    "is_new": true
   },
   {
-    "id": "saramin_55691377",
-    "site": "Saramin",
-    "title": "총무·비서 담당자 채용 (신입)",
-    "company": "대유라이프(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55691377&location=ts&searchword=%EC%B4%9D%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=67d03b8e-0fff-46ae-87b2-956c36c5746c",
-    "deadline": "~ 12/26(토)",
-    "hidden_keyword": "총무",
+    "id": "linkareer_373119",
+    "site": "Linkareer",
+    "title": "[건일제약] 사업개발팀 채용공고",
+    "company": "건일제약",
+    "link": "https://linkareer.com/activity/373119",
+    "deadline": "OPEN",
+    "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-12-01T10:23:26.813437",
-    "is_new": false
+    "scraped_at": "2026-12-27T01:13:00.424880",
+    "is_new": true
   },
   {
-    "id": "saramin_55681502",
+    "id": "saramin_55888971",
     "site": "Saramin",
-    "title": "(주)케이원전자 인사총무팀 채용",
-    "company": "(주)케이원전자",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55681502&location=ts&searchword=%EC%9D%B8%EC%82%AC&searchType=search&paid_fl=n&search_uuid=18202cee-072a-4662-b6a5-0d2461962612",
-    "deadline": "~ 12/26(토)",
-    "hidden_keyword": "인사",
+    "title": "2027년 서강대학교 정규직 신입직원 채용 공고",
+    "company": "서강대학교",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55888971&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=9f7d7273-f683-4a03-9830-a200269b0707",
+    "deadline": "~ 12/31(목)",
+    "hidden_keyword": "채용",
     "category": "HR",
-    "scraped_at": "2026-11-27T03:58:35.789576",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55679063",
-    "site": "Saramin",
-    "title": "[여울회계법인.TH팀] 세무기장 신입직원 채용",
-    "company": "여울회계법인",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55679063&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=37b1ad37-c887-4530-8c37-e97658eb521d",
-    "deadline": "~ 12/26(토)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-11-27T03:58:35.784467",
-    "is_new": false
+    "scraped_at": "2026-12-27T01:13:00.096992",
+    "is_new": true
   },
   {
     "id": "linkareer_368589",
@@ -389,7 +461,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-26T02:02:05.573670",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "jk_50590423",
@@ -401,7 +473,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-26T02:02:05.572861",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55908057",
@@ -413,7 +485,7 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-26T02:02:05.196492",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55905770",
@@ -425,7 +497,7 @@
     "hidden_keyword": "인사",
     "category": "HR",
     "scraped_at": "2026-12-26T02:02:05.195310",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55878610",
@@ -437,7 +509,7 @@
     "hidden_keyword": "세무",
     "category": "Accounting",
     "scraped_at": "2026-12-26T02:02:05.194112",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "saramin_55871804",
@@ -449,7 +521,7 @@
     "hidden_keyword": "세무",
     "category": "Accounting",
     "scraped_at": "2026-12-26T02:02:05.193558",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "jk_50573307",
@@ -569,7 +641,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-24T02:09:53.569118",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -677,19 +749,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-24T02:09:53.358217",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55916242",
-    "site": "Saramin",
-    "title": "[넷마블] 2027 채용전환형 인턴십 #2 (경영지원)",
-    "company": "넷마블(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55916242&location=ts&searchword=HRD&searchType=search&paid_fl=n&search_uuid=b14fa939-78d6-48e5-add0-0b05248549bc",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "HRD",
-    "category": "HR",
-    "scraped_at": "2026-12-24T02:09:53.351287",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -717,30 +777,6 @@
     "is_new": false
   },
   {
-    "id": "saramin_55895822",
-    "site": "Saramin",
-    "title": "(주)농심 출고직 채용(춘천)",
-    "company": "(주)농심",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55895822&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=fe01acf8-800c-4fc3-bcc0-c7be9a3b0e27",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "채용",
-    "category": "HR",
-    "scraped_at": "2026-12-23T02:00:58.677606",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55890362",
-    "site": "Saramin",
-    "title": "2027년도 (주)한주 신규직원 채용 (품질관리)",
-    "company": "(주)한주",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55890362&location=ts&searchword=%EC%B1%84%EC%9A%A9&searchType=search&paid_fl=n&search_uuid=fe01acf8-800c-4fc3-bcc0-c7be9a3b0e27",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "채용",
-    "category": "HR",
-    "scraped_at": "2026-12-23T02:00:58.676893",
-    "is_new": false
-  },
-  {
     "id": "saramin_55901232",
     "site": "Saramin",
     "title": "2027년도 업무지원직 채용(제품 및 자재정리원)",
@@ -750,18 +786,6 @@
     "hidden_keyword": "채용",
     "category": "HR",
     "scraped_at": "2026-12-23T02:00:58.676231",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55881706",
-    "site": "Saramin",
-    "title": "2027. 03. 01.부 한남대학교 정규직원 채용(일행,전산,안전)",
-    "company": "(학)대전기독학원",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881706&location=ts&searchword=%EA%B2%B0%EC%82%B0&searchType=search&paid_fl=n&search_uuid=ee41c363-6fcf-40cb-b0d3-41799088345f",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "결산",
-    "category": "Accounting",
-    "scraped_at": "2026-12-23T02:00:58.673697",
     "is_new": false
   },
   {
@@ -801,7 +825,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-23T02:00:58.668987",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -830,7 +854,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-23T02:00:58.668188",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -857,7 +881,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-23T02:00:58.667507",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -883,7 +907,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-23T02:00:58.665231",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -1834,7 +1858,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-19T01:03:43.669671",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -3682,7 +3706,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-18T01:11:52.420320",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -10287,18 +10311,6 @@
     "is_new": false
   },
   {
-    "id": "saramin_55828377",
-    "site": "Saramin",
-    "title": "세무법인 삼호 거래처 기장관리 신입 채용 (내근)",
-    "company": "세무법인삼호 남부지점",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55828377&location=ts&searchword=%EC%84%B8%EB%AC%B4&searchType=search&paid_fl=n&search_uuid=82a8e115-6dce-4889-b1ef-9e4bbb3e2d94",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "세무",
-    "category": "Accounting",
-    "scraped_at": "2026-12-14T09:52:08.746209",
-    "is_new": false
-  },
-  {
     "id": "saramin_55831077",
     "site": "Saramin",
     "title": "우신특수강(주) 경영지원실 신입 모집(재무.회계)",
@@ -10308,18 +10320,6 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-12-14T09:52:08.743033",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55832600",
-    "site": "Saramin",
-    "title": "회계 및 경리 업무직 모집",
-    "company": "뉴월드쉬핑(주)",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832600&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=80345d0c-3b70-40d1-86fc-393614781e44",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-12-14T09:52:08.742019",
     "is_new": false
   },
   {
@@ -16265,7 +16265,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-10T10:12:19.995223",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -18258,18 +18258,6 @@
     "hidden_keyword": "총무",
     "category": "HR",
     "scraped_at": "2026-12-09T06:22:18.883043",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55783908",
-    "site": "Saramin",
-    "title": "사업팀(입출고 전산관리 및 협회 사무업무) 신입직 채용",
-    "company": "한국장류협동조합",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783908&location=ts&searchword=%EA%B2%B0%EC%82%B0&searchType=search&paid_fl=n&search_uuid=7066fe63-d84f-4c7e-9923-afb10b43529e",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "결산",
-    "category": "Accounting",
-    "scraped_at": "2026-12-09T06:22:18.879746",
     "is_new": false
   },
   {
@@ -29875,7 +29863,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-02T17:14:00.485077",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -32371,7 +32359,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.837951",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -32395,7 +32383,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.830096",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -32419,7 +32407,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.822482",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -32539,7 +32527,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-12-01T10:23:26.805912",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -35273,18 +35261,6 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-11-29T02:56:27.994658",
-    "is_new": false
-  },
-  {
-    "id": "saramin_55697929",
-    "site": "Saramin",
-    "title": "회계 / 총무/ 관리팀 -신입 1명채용",
-    "company": "(주)나브텍",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55697929&location=ts&searchword=%ED%9A%8C%EA%B3%84&searchType=search&paid_fl=n&search_uuid=2cfebcbc-7d66-4632-af9d-fb854ce804b8",
-    "deadline": "~ 12/28(월)",
-    "hidden_keyword": "회계",
-    "category": "Accounting",
-    "scraped_at": "2026-11-29T02:56:27.792587",
     "is_new": false
   },
   {
@@ -53852,7 +53828,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-19T02:59:47.414640",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -55916,7 +55892,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-18T03:24:06.242888",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -72002,7 +71978,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-10T03:59:05.899139",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -75398,7 +75374,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-07T01:33:12.650111",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -75422,7 +75398,7 @@
     },
     "category": "Data",
     "scraped_at": "2026-11-07T01:33:12.650083",
-    "last_seen_at": "2026-12-26T01:59:42.977202+00:00",
+    "last_seen_at": "2026-12-27T01:10:40.542530+00:00",
     "is_new": false
   },
   {
@@ -82260,34 +82236,6 @@
     "hidden_keyword": "회계",
     "category": "Accounting",
     "scraped_at": "2026-10-29T01:36:14.061266",
-    "is_new": false
-  },
-  {
-    "id": "linkareer_360208",
-    "site": "Linkareer",
-    "title": "[캐시워크] 데이터분석 담당 채용전환형 인턴데이터분석, AI/ML엔지니어",
-    "company": "",
-    "link": "https://linkareer.com/activity/360208",
-    "deadline": "",
-    "hidden_keyword": "Data Analyst",
-    "description": "회사정보 회사소개 넛지헬스케어는 행동경제학 이론을 실생활에 적용하여 비만, 당뇨, 고혈압과 같은 만성질환을 예방하고 관리할 수 있도록 돕는 것을 목표로 2016년 설립되었습니다. 현재는 대한민국 국민 2명 중 1명이 사용하고 있는 국민 건강앱 [캐시워크] 를 개발한 디지털 헬스케어 스타트업 입니다. 현재는 캐시워크를 중심으로 지니어트, 캐시닥, 러닝크루, 팀워크, 넛지EAP, 트로스트 등 건강관리·챌린지·정신건강 영역으로 서비스를 확장하며 신체와 정신 건강을 아우르는 통합 디지털 헬스케어 플랫폼으로 성장하고 있습니다. 지원해야 하는 이유 누적 다운로드 3,800만 건 이상, 일간 활성 사용자 약 400만 명 의 '국민 건강관리 앱' 캐시워크를 직접 기획/개발/운영하는 경험을 할 수 있습니다. 2026 포브스코리아 소비자선정 최고의 브랜드 건강관리 앱 부문 2년 연속 1위 2025년 기준 약 1,182억원의 매출과 81억원의 영업이익 을 기록한 재무적으로 튼튼한 기업입니다. 2023년 한국투자파트너스·신한캐피탈·신한투자증권으로부터 300억원을 투자 받아 글로벌로 성장 하고 있습니다. 2020년 미국에 이어 2025년 일본까지 서비스 지역 확대 캐시워크, 센서타워 ‘2025 APAC 어워즈’ 최고의 걷기 리워드 앱 선정 정보보호 관리체계(ISMS) 인증을 5년 연속 획득 하며 대규모 이용자 데이터 운영에 필요한 보안 신뢰성을 갖췄습니다. 2022년 강남역 4번출구 바로 앞 에 사옥을 매입하여 쾌적한 근무환경을 조성했습니다. 1층에 임직원 용 카페테리아를 운영 중입니다. (전 메뉴 50% 무제한 할인) 관련기사 [2026 소비자 선정 최고의 브랜드 대상] 캐시워크 캐시워크, 센서타워 ‘2025 APAC 어워즈’ 최고의 걷기 리워드 앱 선정 캐시워크, 일본에 ‘챌린지 친구’ 도입… K헬스케어 노하우 캐시워크, 5060 ‘액티브 시니어’ 사로잡았다…앱 점유율 4위 안착 “데이터로 건강 관리 혁신”…넛지헬스케어, 기록 기반 서비스 확대 모집부문 및 상세내용 ​ 담당업무 서비스의 주요 문제를 데이터 기반으로 정의하고, 원인을 분석하여 개선 방향을 제안합니다. 서비스의 핵심 지표(KPI)를 설계하고, 지표 변화의 원인을 분석하여 의사결정을 지원합니다. 사용자 행동 데이터를 기반으로 Funnel, Cohort, Retention 등 다양한 분석을 수행하고 인사이트를 도출합니다. 가설을 수립하고 실험(A/B Test 등)을 설계·분석하여 서비스 개선 효과를 검증합니다. 개발·기획·운영 등 다양한 직군과 협업하며 분석 결과를 실제 서비스 개선으로 연결합니다. 지원자격 Python과 SQL을 활용하여 데이터를 직접 추출·가공·분석할 수 있는 분 문제를 데이터로 정의하고, 원인을 끝까지 파고들어 해결한 경험이 있는 분 분석 결과를 근거로 다양한 이해관계자를 설득하고 의사결정을 이끌어본 경험이 있는 분 개발·기획·운영 등 다양한 직군과 원활하게 협업할 수 있는 커뮤니케이션 역량을 갖춘 분 우대사항 데이터 분석 포트폴리오를 보유하신 분 BigQuery 등 클라우드 기반의 대용량 데이터를 다뤄본 경험이 있는 분 A/B 테스트 등 실험을 직접 설계 해보았거나, 인과추론 방법론을 활용하여 결과를 해석해본 경험이 있는 분 여러 데이터 소스를 교차 검증하며 지표의 정합성을 따져본 경험이 있는 분 사용자 행동 로그 등 이벤트 기반 데이터를 분석해본 경험이 있는 분 분석 결과를 단순 리포트로 끝내지 않고 실제 서비스 개선까지 연결해본 경험이 있는 분 대시보드를 구축해 지표를 상시 모니터링한 경험이 있는 분 (Metabase·태블로 등) 아래 분야 중 하나 이상에 대한 이해 또는 프로젝트 경험이 있는 분 서비스 분석 : 사용자 행동 분석,  Funnel, Cohort, AARRR 분석 추천·타겟팅 로직 : 추천 시스템, 개인화, 랭킹 모델, 실험 설계 어뷰징 방지: Fraud Detection, 이상행동 탐지 프로그래매틱 광고 최적화: 미디에이션 워터폴 최적화, 광고 타겟팅·개인화 로직 설계, eCPM·Fill Rate 지표 분석 근무조건 ㆍ근무일시: 주 5일(월~금) 09:00~18:00 (시차출퇴근제 운영) ㆍ근무형태: 인턴직 - 3개월 후 평가를 통해 정규직 전환 가능 ⇒ 정규직 전환 후 계속 근로가능자 必 : 졸업자 또는 졸업예정자 전형절차 ㆍ서류전형 → 코딩테스트 → 1차 인터뷰 → 2차 인터뷰 → 처우협의 및 최종합격 ⇒ 전형과정 중 동의를 통해 레퍼런스체크를 진행할 수 있습니다. ﻿** 당사는 서류합격자에 한해 별도 연락드리고 있습니다. ** 복리후생 및 조직문화 ㆍ프리미엄 프라이데이 운영 (매월 마지막 주 금요일 오전 근무만) ㆍ1층 임직원용 카페테리아 운영 (전 메뉴 50% 무제한 할인) ㆍ식대 지급 및 복지포인트 제공 ㆍ스낵바 (음료, 스낵 등이 무한 제공) ㆍ생일 당일 선물 선택 및 오후 반차 제공 ㆍ창립기념일 특별 휴가 제공 (매년 7월 27일) ㆍ자유로운 연차 사용 분위기 ⇒ 미사용 연차는 수당으로 지급 ㆍ강남 유명 피부과 제휴 (모든 시술 50% 할인 혜택 제공) ㆍ자유 복장, 회식 및 야근 없음 ㆍ쾌적한 사무실 환경 (신사옥 이전) ㆍ경조 휴가 및 경조사비 지원 ㆍ 장기근속자 포상 Refresh휴가 지급 (만 3년부터 2년 주기) ﻿ㆍ본인 및 배우자 대상 프리미엄 건강검진 운영 ㆍ 개발에 필요한 최신형 개인 장비 제공 (맥북 프로, 듀얼 모니터 등) ㆍAI 툴 지원 ㆍ 해외 컨퍼런스 지원 (참가비/항공료/숙박비용 등) ⇒ 백엔드 개발자 : AWS re:Invent ⇒ 웹 프론트엔드 개발자 : Facebook F8 ⇒ 안드로이드 개발자 : Google I/O ⇒ iOS 개발자 : WWDC 입사지원 서류에 허위사실이 발견될 경우, 채용확정 이후라도 채용이 취소될 수 있습니다. 관련 궁금하신 사항은 아래 채용팀으로 문의 바랍니다. 넛지헬스케어 채용팀 💌 recruit@cashwalk.io",
-    "data_relevance": {
-      "matched": true,
-      "score": 4,
-      "matched_keywords": [
-        "SQL",
-        "Python",
-        "Experiment",
-        "Funnel"
-      ],
-      "matched_roles": [
-        "Data Analyst"
-      ],
-      "jd_status": "available",
-      "reason": "관련 직무/JD 확인"
-    },
-    "category": "Data",
-    "scraped_at": "2026-10-28T01:03:49.575815",
     "is_new": false
   },
   {
