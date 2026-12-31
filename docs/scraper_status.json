@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T02:24:46.762239+00:00",
+  "checked_at": "2026-12-31T02:05:58.583329+00:00",
   "sites": {
     "Saramin": {
       "status": "ok",
@@ -10,23 +10,23 @@
     },
     "JobKorea": {
       "status": "ok",
-      "collected": 240,
+      "collected": 245,
       "attempts": 28,
       "failures": 0,
       "reason": ""
     },
     "Linkareer": {
       "status": "ok",
-      "collected": 16,
+      "collected": 15,
       "attempts": 29,
       "failures": 0,
       "reason": ""
     },
     "Incruit": {
       "status": "degraded",
-      "collected": 15,
-      "attempts": 8,
-      "failures": 4,
+      "collected": 9,
+      "attempts": 6,
+      "failures": 3,
       "reason": "ConnectTimeout"
     },
     "Wanted": {
